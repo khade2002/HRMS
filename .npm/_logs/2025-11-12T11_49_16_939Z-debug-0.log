@@ -1,0 +1,1503 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@9.2.0
+2 info using node@v18.19.1
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 2ms
+5 timing config:load:file:/usr/share/nodejs/npm/npmrc Completed in 3ms
+6 timing config:load:builtin Completed in 3ms
+7 timing config:load:cli Completed in 4ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:project Completed in 1ms
+10 timing config:load:file:/home/ubuntu/.npmrc Completed in 0ms
+11 timing config:load:user Completed in 0ms
+12 timing config:load:file:/etc/npmrc Completed in 0ms
+13 timing config:load:global Completed in 1ms
+14 timing config:load:setEnvs Completed in 1ms
+15 timing config:load Completed in 13ms
+16 timing npm:load:configload Completed in 14ms
+17 timing npm:load:mkdirpcache Completed in 1ms
+18 timing npm:load:mkdirplogs Completed in 0ms
+19 verbose title npm install @angular/cli
+20 verbose argv "install" "--global" "@angular/cli"
+21 timing npm:load:setTitle Completed in 2ms
+22 timing config:load:flatten Completed in 5ms
+23 timing npm:load:display Completed in 6ms
+24 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2025-11-12T11_49_16_939Z-
+25 verbose logfile /home/ubuntu/.npm/_logs/2025-11-12T11_49_16_939Z-debug-0.log
+26 timing npm:load:logFile Completed in 9ms
+27 timing npm:load:timers Completed in 0ms
+28 timing npm:load:configScope Completed in 0ms
+29 timing npm:load Completed in 33ms
+30 timing config:load:flatten Completed in 1ms
+31 timing arborist:ctor Completed in 1ms
+32 silly logfile done cleaning log files
+33 timing idealTree:init Completed in 11ms
+34 timing idealTree:userRequests Completed in 5ms
+35 silly idealTree buildDeps
+36 silly fetch manifest @angular/cli@*
+37 http fetch GET 200 https://registry.npmjs.org/@angular%2fcli 181ms (cache miss)
+38 silly placeDep ROOT @angular/cli@20.3.9 OK for:  want: *
+39 silly fetch manifest ini@5.0.0
+40 silly fetch manifest zod@3.25.76
+41 silly fetch manifest yargs@18.0.0
+42 silly fetch manifest listr2@9.0.1
+43 silly fetch manifest pacote@21.0.0
+44 silly fetch manifest semver@7.7.2
+45 silly fetch manifest resolve@1.22.10
+46 silly fetch manifest jsonc-parser@3.3.1
+47 silly fetch manifest algoliasearch@5.35.0
+48 silly fetch manifest npm-package-arg@13.0.0
+49 silly fetch manifest @inquirer/prompts@7.8.2
+50 silly fetch manifest @yarnpkg/lockfile@1.1.0
+51 silly fetch manifest @schematics/angular@20.3.9
+52 silly fetch manifest @angular-devkit/core@20.3.9
+53 silly fetch manifest @angular-devkit/architect@0.2003.9
+54 silly fetch manifest @modelcontextprotocol/sdk@1.17.3
+55 silly fetch manifest @angular-devkit/schematics@20.3.9
+56 silly fetch manifest @listr2/prompt-adapter-inquirer@3.0.1
+57 http fetch GET 200 https://registry.npmjs.org/ini 186ms (cache miss)
+58 http fetch GET 200 https://registry.npmjs.org/@yarnpkg%2flockfile 200ms (cache miss)
+59 http fetch GET 200 https://registry.npmjs.org/@modelcontextprotocol%2fsdk 202ms (cache miss)
+60 http fetch GET 200 https://registry.npmjs.org/@listr2%2fprompt-adapter-inquirer 203ms (cache miss)
+61 http fetch GET 200 https://registry.npmjs.org/jsonc-parser 216ms (cache miss)
+62 http fetch GET 200 https://registry.npmjs.org/npm-package-arg 217ms (cache miss)
+63 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fprompts 226ms (cache miss)
+64 http fetch GET 200 https://registry.npmjs.org/resolve 239ms (cache miss)
+65 http fetch GET 200 https://registry.npmjs.org/semver 244ms (cache miss)
+66 http fetch GET 200 https://registry.npmjs.org/yargs 267ms (cache miss)
+67 http fetch GET 200 https://registry.npmjs.org/pacote 273ms (cache miss)
+68 http fetch GET 200 https://registry.npmjs.org/listr2 315ms (cache miss)
+69 http fetch GET 200 https://registry.npmjs.org/algoliasearch 319ms (cache miss)
+70 http fetch GET 200 https://registry.npmjs.org/zod 342ms (cache miss)
+71 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2fschematics 339ms (cache miss)
+72 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2farchitect 349ms (cache miss)
+73 http fetch GET 200 https://registry.npmjs.org/@schematics%2fangular 406ms (cache miss)
+74 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2fcore 666ms (cache miss)
+75 timing idealTree:#root Completed in 898ms
+76 silly fetch manifest @types/node@>=18
+77 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 118ms (cache miss)
+78 silly fetch manifest chokidar@^4.0.0
+79 http fetch GET 200 https://registry.npmjs.org/chokidar 70ms (cache miss)
+80 silly placeDep node_modules/@angular/cli @angular-devkit/architect@0.2003.9 OK for: @angular/cli@20.3.9 want: 0.2003.9
+81 silly placeDep node_modules/@angular/cli @angular-devkit/core@20.3.9 OK for: @angular/cli@20.3.9 want: 20.3.9
+82 silly placeDep node_modules/@angular/cli @angular-devkit/schematics@20.3.9 OK for: @angular/cli@20.3.9 want: 20.3.9
+83 silly placeDep node_modules/@angular/cli @inquirer/prompts@7.8.2 OK for: @angular/cli@20.3.9 want: 7.8.2
+84 silly placeDep node_modules/@angular/cli @listr2/prompt-adapter-inquirer@3.0.1 OK for: @angular/cli@20.3.9 want: 3.0.1
+85 silly placeDep node_modules/@angular/cli listr2@9.0.1 OK for: @listr2/prompt-adapter-inquirer@3.0.1 want: 9.0.1
+86 silly placeDep node_modules/@angular/cli @modelcontextprotocol/sdk@1.17.3 OK for: @angular/cli@20.3.9 want: 1.17.3
+87 silly placeDep node_modules/@angular/cli @schematics/angular@20.3.9 OK for: @angular/cli@20.3.9 want: 20.3.9
+88 silly placeDep node_modules/@angular/cli @yarnpkg/lockfile@1.1.0 OK for: @angular/cli@20.3.9 want: 1.1.0
+89 silly placeDep node_modules/@angular/cli algoliasearch@5.35.0 OK for: @angular/cli@20.3.9 want: 5.35.0
+90 silly placeDep node_modules/@angular/cli ini@5.0.0 OK for: @angular/cli@20.3.9 want: 5.0.0
+91 silly placeDep node_modules/@angular/cli jsonc-parser@3.3.1 OK for: @angular/cli@20.3.9 want: 3.3.1
+92 silly placeDep node_modules/@angular/cli npm-package-arg@13.0.0 OK for: @angular/cli@20.3.9 want: 13.0.0
+93 silly placeDep node_modules/@angular/cli pacote@21.0.0 OK for: @angular/cli@20.3.9 want: 21.0.0
+94 silly placeDep node_modules/@angular/cli resolve@1.22.10 OK for: @angular/cli@20.3.9 want: 1.22.10
+95 silly placeDep node_modules/@angular/cli semver@7.7.2 OK for: @angular/cli@20.3.9 want: 7.7.2
+96 silly placeDep node_modules/@angular/cli yargs@18.0.0 OK for: @angular/cli@20.3.9 want: 18.0.0
+97 silly placeDep node_modules/@angular/cli zod@3.25.76 OK for: @angular/cli@20.3.9 want: 3.25.76
+98 silly fetch manifest rxjs@7.8.2
+99 silly fetch manifest ajv@8.17.1
+100 silly fetch manifest picomatch@4.0.3
+101 silly fetch manifest source-map@0.7.6
+102 silly fetch manifest ajv-formats@3.0.1
+103 silly fetch manifest ora@8.2.0
+104 silly fetch manifest magic-string@0.30.17
+105 silly fetch manifest @inquirer/input@^4.2.1
+106 silly fetch manifest @inquirer/editor@^4.2.17
+107 silly fetch manifest @inquirer/expand@^4.0.17
+108 silly fetch manifest @inquirer/number@^3.0.17
+109 silly fetch manifest @inquirer/search@^3.1.0
+110 silly fetch manifest @inquirer/select@^4.3.1
+111 silly fetch manifest @inquirer/confirm@^5.1.14
+112 silly fetch manifest @inquirer/rawlist@^4.1.5
+113 silly fetch manifest @inquirer/checkbox@^4.2.1
+114 silly fetch manifest @inquirer/password@^4.0.17
+115 silly fetch manifest @inquirer/type@^3.0.7
+116 silly fetch manifest rfdc@^1.4.1
+117 silly fetch manifest colorette@^2.0.20
+118 silly fetch manifest wrap-ansi@^9.0.0
+119 silly fetch manifest log-update@^6.1.0
+120 silly fetch manifest cli-truncate@^4.0.0
+121 silly fetch manifest eventemitter3@^5.0.1
+122 silly fetch manifest ajv@^6.12.6
+123 silly fetch manifest cors@^2.8.5
+124 silly fetch manifest express@^5.0.1
+125 silly fetch manifest raw-body@^3.0.0
+126 silly fetch manifest cross-spawn@^7.0.5
+127 silly fetch manifest eventsource@^3.0.2
+128 silly fetch manifest content-type@^1.0.5
+129 silly fetch manifest pkce-challenge@^5.0.0
+130 silly fetch manifest eventsource-parser@^3.0.0
+131 silly fetch manifest express-rate-limit@^7.5.0
+132 silly fetch manifest zod-to-json-schema@^3.24.1
+133 silly fetch manifest @algolia/abtesting@1.1.0
+134 silly fetch manifest @algolia/ingestion@1.35.0
+135 silly fetch manifest @algolia/recommend@5.35.0
+136 silly fetch manifest @algolia/monitoring@1.35.0
+137 silly fetch manifest @algolia/client-common@5.35.0
+138 silly fetch manifest @algolia/client-search@5.35.0
+139 silly fetch manifest @algolia/client-insights@5.35.0
+140 silly fetch manifest @algolia/requester-fetch@5.35.0
+141 silly fetch manifest @algolia/client-abtesting@5.35.0
+142 silly fetch manifest @algolia/client-analytics@5.35.0
+143 silly fetch manifest @algolia/requester-node-http@5.35.0
+144 silly fetch manifest @algolia/requester-browser-xhr@5.35.0
+145 silly fetch manifest @algolia/client-personalization@5.35.0
+146 silly fetch manifest @algolia/client-query-suggestions@5.35.0
+147 silly fetch manifest proc-log@^5.0.0
+148 silly fetch manifest hosted-git-info@^9.0.0
+149 silly fetch manifest validate-npm-package-name@^6.0.0
+150 silly fetch manifest tar@^6.1.11
+151 silly fetch manifest ssri@^12.0.0
+152 silly fetch manifest cacache@^19.0.0
+153 silly fetch manifest minipass@^7.0.2
+154 silly fetch manifest sigstore@^3.0.0
+155 silly fetch manifest @npmcli/git@^6.0.0
+156 silly fetch manifest fs-minipass@^3.0.0
+157 silly fetch manifest npm-packlist@^10.0.0
+158 silly fetch manifest promise-retry@^2.0.1
+159 silly fetch manifest npm-package-arg@^12.0.0
+160 silly fetch manifest npm-pick-manifest@^10.0.0
+161 silly fetch manifest @npmcli/run-script@^9.0.0
+162 silly fetch manifest npm-registry-fetch@^18.0.0
+163 silly fetch manifest @npmcli/package-json@^6.0.0
+164 silly fetch manifest @npmcli/promise-spawn@^8.0.0
+165 silly fetch manifest @npmcli/installed-package-contents@^3.0.0
+166 silly fetch manifest path-parse@^1.0.7
+167 silly fetch manifest is-core-module@^2.16.0
+168 silly fetch manifest supports-preserve-symlinks-flag@^1.0.0
+169 silly fetch manifest cliui@^9.0.1
+170 silly fetch manifest escalade@^3.1.1
+171 silly fetch manifest get-caller-file@^2.0.5
+172 silly fetch manifest string-width@^7.2.0
+173 silly fetch manifest y18n@^5.0.5
+174 silly fetch manifest yargs-parser@^22.0.0
+175 http fetch GET 200 https://registry.npmjs.org/colorette 345ms (cache miss)
+176 http fetch GET 200 https://registry.npmjs.org/wrap-ansi 346ms (cache miss)
+177 http fetch GET 200 https://registry.npmjs.org/cli-truncate 355ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/picomatch 372ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fsearch 366ms (cache miss)
+180 http fetch GET 200 https://registry.npmjs.org/log-update 375ms (cache miss)
+181 http fetch GET 200 https://registry.npmjs.org/rfdc 378ms (cache miss)
+182 http fetch GET 200 https://registry.npmjs.org/cors 434ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/content-type 431ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/ajv-formats 453ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/@inquirer%2finput 452ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/eventemitter3 441ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/eventsource 440ms (cache miss)
+188 http fetch GET 200 https://registry.npmjs.org/cross-spawn 444ms (cache miss)
+189 http fetch GET 200 https://registry.npmjs.org/raw-body 487ms (cache miss)
+190 http fetch GET 200 https://registry.npmjs.org/pkce-challenge 486ms (cache miss)
+191 http fetch GET 200 https://registry.npmjs.org/ora 508ms (cache miss)
+192 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fcheckbox 514ms (cache miss)
+193 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fconfirm 528ms (cache miss)
+194 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fpassword 528ms (cache miss)
+195 http fetch GET 200 https://registry.npmjs.org/eventsource-parser 518ms (cache miss)
+196 http fetch GET 200 https://registry.npmjs.org/source-map 558ms (cache miss)
+197 http fetch GET 200 https://registry.npmjs.org/magic-string 573ms (cache miss)
+198 http fetch GET 200 https://registry.npmjs.org/@inquirer%2frawlist 584ms (cache miss)
+199 http fetch GET 200 https://registry.npmjs.org/proc-log 549ms (cache miss)
+200 http fetch GET 200 https://registry.npmjs.org/zod-to-json-schema 581ms (cache miss)
+201 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fnumber 613ms (cache miss)
+202 http fetch GET 200 https://registry.npmjs.org/express-rate-limit 598ms (cache miss)
+203 http fetch GET 200 https://registry.npmjs.org/validate-npm-package-name 580ms (cache miss)
+204 http fetch GET 200 https://registry.npmjs.org/promise-retry 584ms (cache miss)
+205 http fetch GET 200 https://registry.npmjs.org/@inquirer%2feditor 643ms (cache miss)
+206 http fetch GET 200 https://registry.npmjs.org/ssri 601ms (cache miss)
+207 http fetch GET 200 https://registry.npmjs.org/fs-minipass 597ms (cache miss)
+208 http fetch GET 200 https://registry.npmjs.org/hosted-git-info 622ms (cache miss)
+209 http fetch GET 200 https://registry.npmjs.org/minipass 621ms (cache miss)
+210 http fetch GET 200 https://registry.npmjs.org/sigstore 622ms (cache miss)
+211 http fetch GET 200 https://registry.npmjs.org/@npmcli%2fgit 623ms (cache miss)
+212 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fexpand 676ms (cache miss)
+213 http fetch GET 200 https://registry.npmjs.org/npm-pick-manifest 624ms (cache miss)
+214 http fetch GET 200 https://registry.npmjs.org/@npmcli%2fpromise-spawn 622ms (cache miss)
+215 http fetch GET 200 https://registry.npmjs.org/supports-preserve-symlinks-flag 619ms (cache miss)
+216 http fetch GET 200 https://registry.npmjs.org/path-parse 621ms (cache miss)
+217 http fetch GET 200 https://registry.npmjs.org/escalade 618ms (cache miss)
+218 http fetch GET 200 https://registry.npmjs.org/rxjs 690ms (cache miss)
+219 http fetch GET 200 https://registry.npmjs.org/@algolia%2fclient-insights 666ms (cache miss)
+220 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fselect 691ms (cache miss)
+221 http fetch GET 200 https://registry.npmjs.org/express 681ms (cache miss)
+222 http fetch GET 200 https://registry.npmjs.org/y18n 625ms (cache miss)
+223 http fetch GET 200 https://registry.npmjs.org/get-caller-file 628ms (cache miss)
+224 http fetch GET 200 https://registry.npmjs.org/@npmcli%2fpackage-json 647ms (cache miss)
+225 http fetch GET 200 https://registry.npmjs.org/cliui 642ms (cache miss)
+226 http fetch GET 200 https://registry.npmjs.org/string-width 630ms (cache miss)
+227 http fetch GET 200 https://registry.npmjs.org/cacache 662ms (cache miss)
+228 http fetch GET 200 https://registry.npmjs.org/@npmcli%2frun-script 661ms (cache miss)
+229 http fetch GET 200 https://registry.npmjs.org/is-core-module 658ms (cache miss)
+230 http fetch GET 200 https://registry.npmjs.org/@npmcli%2finstalled-package-contents 661ms (cache miss)
+231 http fetch GET 200 https://registry.npmjs.org/npm-packlist 669ms (cache miss)
+232 http fetch GET 200 https://registry.npmjs.org/@algolia%2fclient-common 703ms (cache miss)
+233 http fetch GET 200 https://registry.npmjs.org/tar 688ms (cache miss)
+234 http fetch GET 200 https://registry.npmjs.org/@algolia%2fclient-query-suggestions 700ms (cache miss)
+235 http fetch GET 200 https://registry.npmjs.org/ajv 747ms (cache miss)
+236 http fetch GET 200 https://registry.npmjs.org/npm-registry-fetch 692ms (cache miss)
+237 http fetch GET 200 https://registry.npmjs.org/@algolia%2fmonitoring 742ms (cache miss)
+238 http fetch GET 200 https://registry.npmjs.org/yargs-parser 690ms (cache miss)
+239 http fetch GET 200 https://registry.npmjs.org/@algolia%2fclient-personalization 733ms (cache miss)
+240 http fetch GET 200 https://registry.npmjs.org/@algolia%2frequester-browser-xhr 746ms (cache miss)
+241 http fetch GET 200 https://registry.npmjs.org/ajv 768ms (cache miss)
+242 http fetch GET 200 https://registry.npmjs.org/@algolia%2fingestion 767ms (cache miss)
+243 http fetch GET 200 https://registry.npmjs.org/@algolia%2fclient-analytics 770ms (cache miss)
+244 http fetch GET 200 https://registry.npmjs.org/@algolia%2fabtesting 1031ms (cache miss)
+245 http fetch GET 200 https://registry.npmjs.org/@algolia%2frecommend 1057ms (cache miss)
+246 http fetch GET 200 https://registry.npmjs.org/@algolia%2fclient-search 1155ms (cache miss)
+247 http fetch GET 200 https://registry.npmjs.org/@algolia%2frequester-node-http 1180ms (cache miss)
+248 http fetch GET 200 https://registry.npmjs.org/@algolia%2frequester-fetch 1210ms (cache miss)
+249 http fetch GET 200 https://registry.npmjs.org/@algolia%2fclient-abtesting 1213ms (cache miss)
+250 http fetch GET 200 https://registry.npmjs.org/@inquirer%2ftype 1797ms (cache miss)
+251 timing idealTree:node_modules/@angular/cli Completed in 2064ms
+252 silly placeDep node_modules/@angular/cli rxjs@7.8.2 OK for: @angular-devkit/architect@0.2003.9 want: 7.8.2
+253 silly fetch manifest tslib@^2.1.0
+254 http fetch GET 200 https://registry.npmjs.org/tslib 23ms (cache miss)
+255 timing idealTree:node_modules/@angular/cli/node_modules/@angular-devkit/architect Completed in 26ms
+256 silly placeDep node_modules/@angular/cli ajv@8.17.1 OK for: @angular-devkit/core@20.3.9 want: 8.17.1
+257 silly placeDep node_modules/@angular/cli ajv-formats@3.0.1 OK for: @angular-devkit/core@20.3.9 want: 3.0.1
+258 silly placeDep node_modules/@angular/cli picomatch@4.0.3 OK for: @angular-devkit/core@20.3.9 want: 4.0.3
+259 silly placeDep node_modules/@angular/cli source-map@0.7.6 OK for: @angular-devkit/core@20.3.9 want: 0.7.6
+260 silly fetch manifest fast-uri@^3.0.1
+261 silly fetch manifest fast-deep-equal@^3.1.3
+262 silly fetch manifest require-from-string@^2.0.2
+263 silly fetch manifest json-schema-traverse@^1.0.0
+264 http fetch GET 200 https://registry.npmjs.org/require-from-string 38ms (cache miss)
+265 http fetch GET 200 https://registry.npmjs.org/fast-uri 42ms (cache miss)
+266 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal 42ms (cache miss)
+267 http fetch GET 200 https://registry.npmjs.org/json-schema-traverse 40ms (cache miss)
+268 timing idealTree:node_modules/@angular/cli/node_modules/@angular-devkit/core Completed in 63ms
+269 silly placeDep node_modules/@angular/cli magic-string@0.30.17 OK for: @angular-devkit/schematics@20.3.9 want: 0.30.17
+270 silly placeDep node_modules/@angular/cli ora@8.2.0 OK for: @angular-devkit/schematics@20.3.9 want: 8.2.0
+271 silly fetch manifest @jridgewell/sourcemap-codec@^1.5.0
+272 silly fetch manifest chalk@^5.3.0
+273 silly fetch manifest cli-cursor@^5.0.0
+274 silly fetch manifest strip-ansi@^7.1.0
+275 silly fetch manifest log-symbols@^6.0.0
+276 silly fetch manifest cli-spinners@^2.9.2
+277 silly fetch manifest is-interactive@^2.0.0
+278 silly fetch manifest stdin-discarder@^0.2.2
+279 silly fetch manifest is-unicode-supported@^2.0.0
+280 http fetch GET 200 https://registry.npmjs.org/cli-spinners 66ms (cache miss)
+281 http fetch GET 200 https://registry.npmjs.org/strip-ansi 68ms (cache miss)
+282 http fetch GET 200 https://registry.npmjs.org/log-symbols 69ms (cache miss)
+283 http fetch GET 200 https://registry.npmjs.org/is-interactive 68ms (cache miss)
+284 http fetch GET 200 https://registry.npmjs.org/chalk 72ms (cache miss)
+285 http fetch GET 200 https://registry.npmjs.org/stdin-discarder 69ms (cache miss)
+286 http fetch GET 200 https://registry.npmjs.org/cli-cursor 73ms (cache miss)
+287 http fetch GET 200 https://registry.npmjs.org/is-unicode-supported 69ms (cache miss)
+288 http fetch GET 200 https://registry.npmjs.org/@jridgewell%2fsourcemap-codec 77ms (cache miss)
+289 timing idealTree:node_modules/@angular/cli/node_modules/@angular-devkit/schematics Completed in 83ms
+290 silly placeDep node_modules/@angular/cli @inquirer/checkbox@4.3.1 OK for: @inquirer/prompts@7.8.2 want: ^4.2.1
+291 silly placeDep node_modules/@angular/cli @inquirer/confirm@5.1.20 OK for: @inquirer/prompts@7.8.2 want: ^5.1.14
+292 silly placeDep node_modules/@angular/cli @inquirer/editor@4.2.22 OK for: @inquirer/prompts@7.8.2 want: ^4.2.17
+293 silly placeDep node_modules/@angular/cli @inquirer/expand@4.0.22 OK for: @inquirer/prompts@7.8.2 want: ^4.0.17
+294 silly placeDep node_modules/@angular/cli @inquirer/input@4.3.0 OK for: @inquirer/prompts@7.8.2 want: ^4.2.1
+295 silly placeDep node_modules/@angular/cli @inquirer/number@3.0.22 OK for: @inquirer/prompts@7.8.2 want: ^3.0.17
+296 silly placeDep node_modules/@angular/cli @inquirer/password@4.0.22 OK for: @inquirer/prompts@7.8.2 want: ^4.0.17
+297 silly placeDep node_modules/@angular/cli @inquirer/rawlist@4.1.10 OK for: @inquirer/prompts@7.8.2 want: ^4.1.5
+298 silly placeDep node_modules/@angular/cli @inquirer/search@3.2.1 OK for: @inquirer/prompts@7.8.2 want: ^3.1.0
+299 silly placeDep node_modules/@angular/cli @inquirer/select@4.4.1 OK for: @inquirer/prompts@7.8.2 want: ^4.3.1
+300 silly fetch manifest @inquirer/ansi@^1.0.2
+301 silly fetch manifest @inquirer/core@^10.3.1
+302 silly fetch manifest @inquirer/figures@^1.0.15
+303 silly fetch manifest @inquirer/type@^3.0.10
+304 silly fetch manifest yoctocolors-cjs@^2.1.3
+305 silly fetch manifest @inquirer/external-editor@^1.0.3
+306 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fexternal-editor 97ms (cache miss)
+307 http fetch GET 200 https://registry.npmjs.org/yoctocolors-cjs 100ms (cache miss)
+308 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fansi 105ms (cache miss)
+309 http fetch GET 200 https://registry.npmjs.org/@inquirer%2ffigures 105ms (cache miss)
+310 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fcore 107ms (cache miss)
+311 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/prompts Completed in 142ms
+312 silly placeDep node_modules/@angular/cli @inquirer/ansi@1.0.2 OK for: @inquirer/checkbox@4.3.1 want: ^1.0.2
+313 silly placeDep node_modules/@angular/cli @inquirer/core@10.3.1 OK for: @inquirer/checkbox@4.3.1 want: ^10.3.1
+314 silly placeDep node_modules/@angular/cli @inquirer/figures@1.0.15 OK for: @inquirer/checkbox@4.3.1 want: ^1.0.15
+315 silly placeDep node_modules/@angular/cli @inquirer/type@3.0.10 OK for: @inquirer/checkbox@4.3.1 want: ^3.0.10
+316 silly placeDep node_modules/@angular/cli yoctocolors-cjs@2.1.3 OK for: @inquirer/checkbox@4.3.1 want: ^2.1.3
+317 silly fetch manifest cli-width@^4.1.0
+318 silly fetch manifest mute-stream@^3.0.0
+319 silly fetch manifest signal-exit@^4.1.0
+320 silly fetch manifest wrap-ansi@^6.2.0
+321 http fetch GET 200 https://registry.npmjs.org/cli-width 38ms (cache miss)
+322 http fetch GET 200 https://registry.npmjs.org/mute-stream 37ms (cache miss)
+323 http fetch GET 200 https://registry.npmjs.org/signal-exit 40ms (cache miss)
+324 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/checkbox Completed in 58ms
+325 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/ansi Completed in 0ms
+326 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/confirm Completed in 0ms
+327 silly placeDep node_modules/@angular/cli cli-width@4.1.0 OK for: @inquirer/core@10.3.1 want: ^4.1.0
+328 silly placeDep node_modules/@angular/cli mute-stream@3.0.0 OK for: @inquirer/core@10.3.1 want: ^3.0.0
+329 silly placeDep node_modules/@angular/cli signal-exit@4.1.0 OK for: @inquirer/core@10.3.1 want: ^4.1.0
+330 silly placeDep node_modules/@angular/cli wrap-ansi@6.2.0 OK for: @inquirer/core@10.3.1 want: ^6.2.0
+331 silly fetch manifest strip-ansi@^6.0.0
+332 silly fetch manifest ansi-styles@^4.0.0
+333 silly fetch manifest string-width@^4.1.0
+334 http fetch GET 200 https://registry.npmjs.org/ansi-styles 28ms (cache miss)
+335 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/core Completed in 40ms
+336 silly placeDep node_modules/@angular/cli @inquirer/external-editor@1.0.3 OK for: @inquirer/editor@4.2.22 want: ^1.0.3
+337 silly fetch manifest chardet@^2.1.1
+338 silly fetch manifest iconv-lite@^0.7.0
+339 http fetch GET 200 https://registry.npmjs.org/chardet 26ms (cache miss)
+340 http fetch GET 200 https://registry.npmjs.org/iconv-lite 32ms (cache miss)
+341 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/editor Completed in 36ms
+342 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/expand Completed in 0ms
+343 silly placeDep node_modules/@angular/cli chardet@2.1.1 OK for: @inquirer/external-editor@1.0.3 want: ^2.1.1
+344 silly placeDep node_modules/@angular/cli iconv-lite@0.7.0 OK for: @inquirer/external-editor@1.0.3 want: ^0.7.0
+345 silly fetch manifest safer-buffer@>= 2.1.2 < 3.0.0
+346 http fetch GET 200 https://registry.npmjs.org/safer-buffer 30ms (cache miss)
+347 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/external-editor Completed in 33ms
+348 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/figures Completed in 0ms
+349 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/input Completed in 0ms
+350 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/number Completed in 0ms
+351 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/password Completed in 0ms
+352 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/rawlist Completed in 0ms
+353 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/search Completed in 0ms
+354 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/select Completed in 0ms
+355 timing idealTree:node_modules/@angular/cli/node_modules/@inquirer/type Completed in 0ms
+356 timing idealTree:node_modules/@angular/cli/node_modules/@listr2/prompt-adapter-inquirer Completed in 0ms
+357 silly fetch manifest zod@^3.23.8
+358 silly placeDep node_modules/@angular/cli/node_modules/@modelcontextprotocol/sdk ajv@6.12.6 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^6.12.6
+359 silly placeDep node_modules/@angular/cli content-type@1.0.5 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^1.0.5
+360 silly placeDep node_modules/@angular/cli cors@2.8.5 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^2.8.5
+361 silly placeDep node_modules/@angular/cli cross-spawn@7.0.6 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^7.0.5
+362 silly placeDep node_modules/@angular/cli eventsource@3.0.7 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^3.0.2
+363 silly placeDep node_modules/@angular/cli eventsource-parser@3.0.6 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^3.0.0
+364 silly placeDep node_modules/@angular/cli express@5.1.0 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^5.0.1
+365 silly placeDep node_modules/@angular/cli express-rate-limit@7.5.1 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^7.5.0
+366 silly placeDep node_modules/@angular/cli pkce-challenge@5.0.0 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^5.0.0
+367 silly placeDep node_modules/@angular/cli raw-body@3.0.1 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^3.0.0
+368 silly placeDep node_modules/@angular/cli zod-to-json-schema@3.24.6 OK for: @modelcontextprotocol/sdk@1.17.3 want: ^3.24.1
+369 silly fetch manifest uri-js@^4.2.2
+370 silly fetch manifest fast-deep-equal@^3.1.1
+371 silly fetch manifest json-schema-traverse@^0.4.1
+372 silly fetch manifest fast-json-stable-stringify@^2.0.0
+373 silly fetch manifest vary@^1
+374 silly fetch manifest object-assign@^4
+375 silly fetch manifest which@^2.0.1
+376 silly fetch manifest path-key@^3.1.0
+377 silly fetch manifest shebang-command@^2.0.0
+378 silly fetch manifest qs@^6.14.0
+379 silly fetch manifest etag@^1.8.1
+380 silly fetch manifest once@^1.4.0
+381 silly fetch manifest send@^1.1.0
+382 silly fetch manifest vary@^1.1.2
+383 silly fetch manifest debug@^4.4.0
+384 silly fetch manifest fresh@^2.0.0
+385 silly fetch manifest cookie@^0.7.1
+386 silly fetch manifest router@^2.2.0
+387 silly fetch manifest accepts@^2.0.0
+388 silly fetch manifest type-is@^2.0.1
+389 silly fetch manifest parseurl@^1.3.3
+390 silly fetch manifest statuses@^2.0.1
+391 silly fetch manifest encodeurl@^2.0.0
+392 silly fetch manifest mime-types@^3.0.0
+393 silly fetch manifest proxy-addr@^2.0.7
+394 silly fetch manifest body-parser@^2.2.0
+395 silly fetch manifest escape-html@^1.0.3
+396 silly fetch manifest http-errors@^2.0.0
+397 silly fetch manifest on-finished@^2.4.1
+398 silly fetch manifest finalhandler@^2.1.0
+399 silly fetch manifest range-parser@^1.2.1
+400 silly fetch manifest serve-static@^2.2.0
+401 silly fetch manifest cookie-signature@^1.2.1
+402 silly fetch manifest merge-descriptors@^2.0.0
+403 silly fetch manifest content-disposition@^1.0.0
+404 silly fetch manifest bytes@3.1.2
+405 silly fetch manifest http-errors@2.0.0
+406 silly fetch manifest unpipe@1.0.0
+407 http fetch GET 200 https://registry.npmjs.org/uri-js 148ms (cache miss)
+408 http fetch GET 200 https://registry.npmjs.org/shebang-command 154ms (cache miss)
+409 http fetch GET 200 https://registry.npmjs.org/once 152ms (cache miss)
+410 http fetch GET 200 https://registry.npmjs.org/fresh 149ms (cache miss)
+411 http fetch GET 200 https://registry.npmjs.org/vary 161ms (cache miss)
+412 http fetch GET 200 https://registry.npmjs.org/object-assign 160ms (cache miss)
+413 http fetch GET 200 https://registry.npmjs.org/which 160ms (cache miss)
+414 http fetch GET 200 https://registry.npmjs.org/path-key 160ms (cache miss)
+415 http fetch GET 200 https://registry.npmjs.org/etag 159ms (cache miss)
+416 http fetch GET 200 https://registry.npmjs.org/parseurl 152ms (cache miss)
+417 http fetch GET 200 https://registry.npmjs.org/vary 158ms (cache miss)
+418 http fetch GET 200 https://registry.npmjs.org/accepts 155ms (cache miss)
+419 http fetch GET 200 https://registry.npmjs.org/type-is 156ms (cache miss)
+420 http fetch GET 200 https://registry.npmjs.org/statuses 154ms (cache miss)
+421 http fetch GET 200 https://registry.npmjs.org/on-finished 151ms (cache miss)
+422 http fetch GET 200 https://registry.npmjs.org/escape-html 152ms (cache miss)
+423 http fetch GET 200 https://registry.npmjs.org/cookie 159ms (cache miss)
+424 http fetch GET 200 https://registry.npmjs.org/fast-json-stable-stringify 171ms (cache miss)
+425 http fetch GET 200 https://registry.npmjs.org/unpipe 147ms (cache miss)
+426 http fetch GET 200 https://registry.npmjs.org/merge-descriptors 149ms (cache miss)
+427 http fetch GET 200 https://registry.npmjs.org/encodeurl 158ms (cache miss)
+428 http fetch GET 200 https://registry.npmjs.org/send 165ms (cache miss)
+429 http fetch GET 200 https://registry.npmjs.org/finalhandler 154ms (cache miss)
+430 http fetch GET 200 https://registry.npmjs.org/range-parser 154ms (cache miss)
+431 http fetch GET 200 https://registry.npmjs.org/content-disposition 152ms (cache miss)
+432 http fetch GET 200 https://registry.npmjs.org/proxy-addr 159ms (cache miss)
+433 http fetch GET 200 https://registry.npmjs.org/http-errors 159ms (cache miss)
+434 http fetch GET 200 https://registry.npmjs.org/cookie-signature 155ms (cache miss)
+435 http fetch GET 200 https://registry.npmjs.org/mime-types 162ms (cache miss)
+436 http fetch GET 200 https://registry.npmjs.org/debug 169ms (cache miss)
+437 http fetch GET 200 https://registry.npmjs.org/router 168ms (cache miss)
+438 http fetch GET 200 https://registry.npmjs.org/serve-static 159ms (cache miss)
+439 http fetch GET 200 https://registry.npmjs.org/bytes 157ms (cache miss)
+440 http fetch GET 200 https://registry.npmjs.org/qs 176ms (cache miss)
+441 http fetch GET 200 https://registry.npmjs.org/http-errors 158ms (cache miss)
+442 http fetch GET 200 https://registry.npmjs.org/body-parser 167ms (cache miss)
+443 timing idealTree:node_modules/@angular/cli/node_modules/@modelcontextprotocol/sdk Completed in 217ms
+444 timing idealTree:node_modules/@angular/cli/node_modules/@schematics/angular Completed in 1ms
+445 timing idealTree:node_modules/@angular/cli/node_modules/@yarnpkg/lockfile Completed in 0ms
+446 silly placeDep node_modules/@angular/cli fast-deep-equal@3.1.3 OK for: ajv@8.17.1 want: ^3.1.3
+447 silly placeDep node_modules/@angular/cli fast-uri@3.1.0 OK for: ajv@8.17.1 want: ^3.0.1
+448 silly placeDep node_modules/@angular/cli json-schema-traverse@1.0.0 OK for: ajv@8.17.1 want: ^1.0.0
+449 silly placeDep node_modules/@angular/cli require-from-string@2.0.2 OK for: ajv@8.17.1 want: ^2.0.2
+450 timing idealTree:node_modules/@angular/cli/node_modules/ajv Completed in 5ms
+451 timing idealTree:node_modules/@angular/cli/node_modules/ajv-formats Completed in 0ms
+452 silly placeDep node_modules/@angular/cli @algolia/abtesting@1.1.0 OK for: algoliasearch@5.35.0 want: 1.1.0
+453 silly placeDep node_modules/@angular/cli @algolia/client-abtesting@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+454 silly placeDep node_modules/@angular/cli @algolia/client-analytics@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+455 silly placeDep node_modules/@angular/cli @algolia/client-common@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+456 silly placeDep node_modules/@angular/cli @algolia/client-insights@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+457 silly placeDep node_modules/@angular/cli @algolia/client-personalization@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+458 silly placeDep node_modules/@angular/cli @algolia/client-query-suggestions@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+459 silly placeDep node_modules/@angular/cli @algolia/client-search@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+460 silly placeDep node_modules/@angular/cli @algolia/ingestion@1.35.0 OK for: algoliasearch@5.35.0 want: 1.35.0
+461 silly placeDep node_modules/@angular/cli @algolia/monitoring@1.35.0 OK for: algoliasearch@5.35.0 want: 1.35.0
+462 silly placeDep node_modules/@angular/cli @algolia/recommend@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+463 silly placeDep node_modules/@angular/cli @algolia/requester-browser-xhr@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+464 silly placeDep node_modules/@angular/cli @algolia/requester-fetch@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+465 silly placeDep node_modules/@angular/cli @algolia/requester-node-http@5.35.0 OK for: algoliasearch@5.35.0 want: 5.35.0
+466 timing idealTree:node_modules/@angular/cli/node_modules/algoliasearch Completed in 19ms
+467 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/abtesting Completed in 0ms
+468 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/client-abtesting Completed in 0ms
+469 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/client-analytics Completed in 0ms
+470 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/client-common Completed in 0ms
+471 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/client-insights Completed in 0ms
+472 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/client-personalization Completed in 0ms
+473 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/client-query-suggestions Completed in 0ms
+474 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/client-search Completed in 0ms
+475 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/ingestion Completed in 0ms
+476 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/monitoring Completed in 0ms
+477 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/recommend Completed in 0ms
+478 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/requester-browser-xhr Completed in 0ms
+479 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/requester-fetch Completed in 0ms
+480 timing idealTree:node_modules/@angular/cli/node_modules/@algolia/requester-node-http Completed in 1ms
+481 timing idealTree:node_modules/@angular/cli/node_modules/chardet Completed in 0ms
+482 timing idealTree:node_modules/@angular/cli/node_modules/cli-width Completed in 0ms
+483 timing idealTree:node_modules/@angular/cli/node_modules/content-type Completed in 0ms
+484 silly placeDep node_modules/@angular/cli object-assign@4.1.1 OK for: cors@2.8.5 want: ^4
+485 silly placeDep node_modules/@angular/cli vary@1.1.2 OK for: cors@2.8.5 want: ^1
+486 timing idealTree:node_modules/@angular/cli/node_modules/cors Completed in 5ms
+487 silly placeDep node_modules/@angular/cli path-key@3.1.1 OK for: cross-spawn@7.0.6 want: ^3.1.0
+488 silly placeDep node_modules/@angular/cli shebang-command@2.0.0 OK for: cross-spawn@7.0.6 want: ^2.0.0
+489 silly placeDep node_modules/@angular/cli which@2.0.2 OK for: cross-spawn@7.0.6 want: ^2.0.1
+490 silly fetch manifest shebang-regex@^3.0.0
+491 silly fetch manifest isexe@^2.0.0
+492 http fetch GET 200 https://registry.npmjs.org/isexe 26ms (cache miss)
+493 http fetch GET 200 https://registry.npmjs.org/shebang-regex 28ms (cache miss)
+494 timing idealTree:node_modules/@angular/cli/node_modules/cross-spawn Completed in 38ms
+495 timing idealTree:node_modules/@angular/cli/node_modules/eventsource Completed in 0ms
+496 timing idealTree:node_modules/@angular/cli/node_modules/eventsource-parser Completed in 0ms
+497 silly placeDep node_modules/@angular/cli accepts@2.0.0 OK for: express@5.1.0 want: ^2.0.0
+498 silly placeDep node_modules/@angular/cli body-parser@2.2.0 OK for: express@5.1.0 want: ^2.2.0
+499 silly placeDep node_modules/@angular/cli content-disposition@1.0.0 OK for: express@5.1.0 want: ^1.0.0
+500 silly placeDep node_modules/@angular/cli cookie@0.7.2 OK for: express@5.1.0 want: ^0.7.1
+501 silly placeDep node_modules/@angular/cli cookie-signature@1.2.2 OK for: express@5.1.0 want: ^1.2.1
+502 silly placeDep node_modules/@angular/cli debug@4.4.3 OK for: express@5.1.0 want: ^4.4.0
+503 silly placeDep node_modules/@angular/cli encodeurl@2.0.0 OK for: express@5.1.0 want: ^2.0.0
+504 silly placeDep node_modules/@angular/cli escape-html@1.0.3 OK for: express@5.1.0 want: ^1.0.3
+505 silly placeDep node_modules/@angular/cli etag@1.8.1 OK for: express@5.1.0 want: ^1.8.1
+506 silly placeDep node_modules/@angular/cli finalhandler@2.1.0 OK for: express@5.1.0 want: ^2.1.0
+507 silly placeDep node_modules/@angular/cli fresh@2.0.0 OK for: express@5.1.0 want: ^2.0.0
+508 silly placeDep node_modules/@angular/cli http-errors@2.0.0 OK for: express@5.1.0 want: ^2.0.0
+509 silly placeDep node_modules/@angular/cli merge-descriptors@2.0.0 OK for: express@5.1.0 want: ^2.0.0
+510 silly placeDep node_modules/@angular/cli mime-types@3.0.1 OK for: express@5.1.0 want: ^3.0.0
+511 silly placeDep node_modules/@angular/cli on-finished@2.4.1 OK for: express@5.1.0 want: ^2.4.1
+512 silly placeDep node_modules/@angular/cli once@1.4.0 OK for: express@5.1.0 want: ^1.4.0
+513 silly placeDep node_modules/@angular/cli parseurl@1.3.3 OK for: express@5.1.0 want: ^1.3.3
+514 silly placeDep node_modules/@angular/cli proxy-addr@2.0.7 OK for: express@5.1.0 want: ^2.0.7
+515 silly placeDep node_modules/@angular/cli qs@6.14.0 OK for: express@5.1.0 want: ^6.14.0
+516 silly placeDep node_modules/@angular/cli range-parser@1.2.1 OK for: express@5.1.0 want: ^1.2.1
+517 silly placeDep node_modules/@angular/cli router@2.2.0 OK for: express@5.1.0 want: ^2.2.0
+518 silly placeDep node_modules/@angular/cli send@1.2.0 OK for: express@5.1.0 want: ^1.1.0
+519 silly placeDep node_modules/@angular/cli serve-static@2.2.0 OK for: express@5.1.0 want: ^2.2.0
+520 silly placeDep node_modules/@angular/cli statuses@2.0.2 OK for: express@5.1.0 want: ^2.0.1
+521 silly placeDep node_modules/@angular/cli type-is@2.0.1 OK for: express@5.1.0 want: ^2.0.1
+522 silly fetch manifest negotiator@^1.0.0
+523 silly fetch manifest bytes@^3.1.2
+524 silly fetch manifest iconv-lite@^0.6.3
+525 silly fetch manifest safe-buffer@5.2.1
+526 silly fetch manifest ms@^2.1.3
+527 silly fetch manifest depd@2.0.0
+528 silly fetch manifest inherits@2.0.4
+529 silly fetch manifest statuses@2.0.1
+530 silly fetch manifest toidentifier@1.0.1
+531 silly fetch manifest setprototypeof@1.2.0
+532 silly fetch manifest mime-db@^1.54.0
+533 silly fetch manifest ee-first@1.1.1
+534 silly fetch manifest wrappy@1
+535 silly fetch manifest forwarded@0.2.0
+536 silly fetch manifest ipaddr.js@1.9.1
+537 silly fetch manifest side-channel@^1.1.0
+538 silly fetch manifest depd@^2.0.0
+539 silly fetch manifest is-promise@^4.0.0
+540 silly fetch manifest path-to-regexp@^8.0.0
+541 silly fetch manifest media-typer@^1.1.0
+542 http fetch GET 200 https://registry.npmjs.org/toidentifier 73ms (cache miss)
+543 http fetch GET 200 https://registry.npmjs.org/depd 68ms (cache miss)
+544 http fetch GET 200 https://registry.npmjs.org/safe-buffer 77ms (cache miss)
+545 http fetch GET 200 https://registry.npmjs.org/side-channel 69ms (cache miss)
+546 http fetch GET 200 https://registry.npmjs.org/depd 77ms (cache miss)
+547 http fetch GET 200 https://registry.npmjs.org/ee-first 73ms (cache miss)
+548 http fetch GET 200 https://registry.npmjs.org/ipaddr.js 71ms (cache miss)
+549 http fetch GET 200 https://registry.npmjs.org/forwarded 73ms (cache miss)
+550 http fetch GET 200 https://registry.npmjs.org/is-promise 70ms (cache miss)
+551 http fetch GET 200 https://registry.npmjs.org/negotiator 81ms (cache miss)
+552 http fetch GET 200 https://registry.npmjs.org/inherits 79ms (cache miss)
+553 http fetch GET 200 https://registry.npmjs.org/wrappy 74ms (cache miss)
+554 http fetch GET 200 https://registry.npmjs.org/ms 81ms (cache miss)
+555 http fetch GET 200 https://registry.npmjs.org/setprototypeof 78ms (cache miss)
+556 http fetch GET 200 https://registry.npmjs.org/media-typer 79ms (cache miss)
+557 http fetch GET 200 https://registry.npmjs.org/mime-db 87ms (cache miss)
+558 http fetch GET 200 https://registry.npmjs.org/path-to-regexp 84ms (cache miss)
+559 timing idealTree:node_modules/@angular/cli/node_modules/express Completed in 137ms
+560 silly placeDep node_modules/@angular/cli negotiator@1.0.0 OK for: accepts@2.0.0 want: ^1.0.0
+561 timing idealTree:node_modules/@angular/cli/node_modules/accepts Completed in 1ms
+562 silly placeDep node_modules/@angular/cli bytes@3.1.2 OK for: body-parser@2.2.0 want: ^3.1.2
+563 silly placeDep node_modules/@angular/cli/node_modules/body-parser iconv-lite@0.6.3 OK for: body-parser@2.2.0 want: ^0.6.3
+564 timing idealTree:node_modules/@angular/cli/node_modules/body-parser Completed in 3ms
+565 timing idealTree:node_modules/@angular/cli/node_modules/bytes Completed in 0ms
+566 silly placeDep node_modules/@angular/cli safe-buffer@5.2.1 OK for: content-disposition@1.0.0 want: 5.2.1
+567 timing idealTree:node_modules/@angular/cli/node_modules/content-disposition Completed in 1ms
+568 timing idealTree:node_modules/@angular/cli/node_modules/cookie Completed in 0ms
+569 timing idealTree:node_modules/@angular/cli/node_modules/cookie-signature Completed in 0ms
+570 silly placeDep node_modules/@angular/cli ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+571 timing idealTree:node_modules/@angular/cli/node_modules/debug Completed in 1ms
+572 timing idealTree:node_modules/@angular/cli/node_modules/encodeurl Completed in 0ms
+573 timing idealTree:node_modules/@angular/cli/node_modules/escape-html Completed in 0ms
+574 timing idealTree:node_modules/@angular/cli/node_modules/etag Completed in 0ms
+575 timing idealTree:node_modules/@angular/cli/node_modules/express-rate-limit Completed in 0ms
+576 timing idealTree:node_modules/@angular/cli/node_modules/fast-deep-equal Completed in 0ms
+577 timing idealTree:node_modules/@angular/cli/node_modules/fast-uri Completed in 0ms
+578 timing idealTree:node_modules/@angular/cli/node_modules/finalhandler Completed in 0ms
+579 timing idealTree:node_modules/@angular/cli/node_modules/fresh Completed in 0ms
+580 silly placeDep node_modules/@angular/cli depd@2.0.0 OK for: http-errors@2.0.0 want: 2.0.0
+581 silly placeDep node_modules/@angular/cli inherits@2.0.4 OK for: http-errors@2.0.0 want: 2.0.4
+582 silly placeDep node_modules/@angular/cli setprototypeof@1.2.0 OK for: http-errors@2.0.0 want: 1.2.0
+583 silly placeDep node_modules/@angular/cli/node_modules/http-errors statuses@2.0.1 OK for: http-errors@2.0.0 want: 2.0.1
+584 silly placeDep node_modules/@angular/cli toidentifier@1.0.1 OK for: http-errors@2.0.0 want: 1.0.1
+585 timing idealTree:node_modules/@angular/cli/node_modules/http-errors Completed in 4ms
+586 timing idealTree:node_modules/@angular/cli/node_modules/depd Completed in 0ms
+587 silly placeDep node_modules/@angular/cli safer-buffer@2.1.2 OK for: iconv-lite@0.7.0 want: >= 2.1.2 < 3.0.0
+588 timing idealTree:node_modules/@angular/cli/node_modules/iconv-lite Completed in 2ms
+589 timing idealTree:node_modules/@angular/cli/node_modules/inherits Completed in 0ms
+590 timing idealTree:node_modules/@angular/cli/node_modules/ini Completed in 0ms
+591 timing idealTree:node_modules/@angular/cli/node_modules/json-schema-traverse Completed in 0ms
+592 timing idealTree:node_modules/@angular/cli/node_modules/jsonc-parser Completed in 0ms
+593 silly placeDep node_modules/@angular/cli cli-truncate@4.0.0 OK for: listr2@9.0.1 want: ^4.0.0
+594 silly placeDep node_modules/@angular/cli colorette@2.0.20 OK for: listr2@9.0.1 want: ^2.0.20
+595 silly placeDep node_modules/@angular/cli eventemitter3@5.0.1 OK for: listr2@9.0.1 want: ^5.0.1
+596 silly placeDep node_modules/@angular/cli log-update@6.1.0 OK for: listr2@9.0.1 want: ^6.1.0
+597 silly placeDep node_modules/@angular/cli rfdc@1.4.1 OK for: listr2@9.0.1 want: ^1.4.1
+598 silly placeDep node_modules/@angular/cli/node_modules/listr2 wrap-ansi@9.0.2 OK for: listr2@9.0.1 want: ^9.0.0
+599 silly fetch manifest slice-ansi@^5.0.0
+600 silly fetch manifest string-width@^7.0.0
+601 silly fetch manifest slice-ansi@^7.1.0
+602 silly fetch manifest ansi-escapes@^7.0.0
+603 silly fetch manifest ansi-styles@^6.2.1
+604 http fetch GET 200 https://registry.npmjs.org/ansi-escapes 26ms (cache miss)
+605 http fetch GET 200 https://registry.npmjs.org/slice-ansi 27ms (cache miss)
+606 http fetch GET 200 https://registry.npmjs.org/slice-ansi 35ms (cache miss)
+607 timing idealTree:node_modules/@angular/cli/node_modules/listr2 Completed in 42ms
+608 silly placeDep node_modules/@angular/cli slice-ansi@5.0.0 OK for: cli-truncate@4.0.0 want: ^5.0.0
+609 silly placeDep node_modules/@angular/cli string-width@7.2.0 OK for: cli-truncate@4.0.0 want: ^7.0.0
+610 silly fetch manifest ansi-styles@^6.0.0
+611 silly fetch manifest is-fullwidth-code-point@^4.0.0
+612 silly fetch manifest emoji-regex@^10.3.0
+613 silly fetch manifest get-east-asian-width@^1.0.0
+614 http fetch GET 200 https://registry.npmjs.org/get-east-asian-width 30ms (cache miss)
+615 http fetch GET 200 https://registry.npmjs.org/is-fullwidth-code-point 33ms (cache miss)
+616 http fetch GET 200 https://registry.npmjs.org/emoji-regex 33ms (cache miss)
+617 timing idealTree:node_modules/@angular/cli/node_modules/cli-truncate Completed in 38ms
+618 timing idealTree:node_modules/@angular/cli/node_modules/colorette Completed in 0ms
+619 timing idealTree:node_modules/@angular/cli/node_modules/eventemitter3 Completed in 0ms
+620 silly placeDep node_modules/@angular/cli ansi-escapes@7.2.0 OK for: log-update@6.1.0 want: ^7.0.0
+621 silly placeDep node_modules/@angular/cli cli-cursor@5.0.0 OK for: log-update@6.1.0 want: ^5.0.0
+622 silly placeDep node_modules/@angular/cli/node_modules/log-update slice-ansi@7.1.2 OK for: log-update@6.1.0 want: ^7.1.0
+623 silly placeDep node_modules/@angular/cli strip-ansi@7.1.2 OK for: log-update@6.1.0 want: ^7.1.0
+624 silly placeDep node_modules/@angular/cli/node_modules/log-update wrap-ansi@9.0.2 OK for: log-update@6.1.0 want: ^9.0.0
+625 silly fetch manifest environment@^1.0.0
+626 silly fetch manifest restore-cursor@^5.0.0
+627 silly fetch manifest is-fullwidth-code-point@^5.0.0
+628 silly fetch manifest ansi-regex@^6.0.1
+629 http fetch GET 200 https://registry.npmjs.org/ansi-regex 24ms (cache miss)
+630 http fetch GET 200 https://registry.npmjs.org/environment 28ms (cache miss)
+631 http fetch GET 200 https://registry.npmjs.org/restore-cursor 48ms (cache miss)
+632 timing idealTree:node_modules/@angular/cli/node_modules/log-update Completed in 56ms
+633 silly placeDep node_modules/@angular/cli environment@1.1.0 OK for: ansi-escapes@7.2.0 want: ^1.0.0
+634 timing idealTree:node_modules/@angular/cli/node_modules/ansi-escapes Completed in 1ms
+635 silly placeDep node_modules/@angular/cli restore-cursor@5.1.0 OK for: cli-cursor@5.0.0 want: ^5.0.0
+636 silly fetch manifest onetime@^7.0.0
+637 http fetch GET 200 https://registry.npmjs.org/onetime 26ms (cache miss)
+638 timing idealTree:node_modules/@angular/cli/node_modules/cli-cursor Completed in 28ms
+639 timing idealTree:node_modules/@angular/cli/node_modules/environment Completed in 0ms
+640 silly placeDep node_modules/@angular/cli @jridgewell/sourcemap-codec@1.5.5 OK for: magic-string@0.30.17 want: ^1.5.0
+641 timing idealTree:node_modules/@angular/cli/node_modules/magic-string Completed in 2ms
+642 timing idealTree:node_modules/@angular/cli/node_modules/@jridgewell/sourcemap-codec Completed in 0ms
+643 timing idealTree:node_modules/@angular/cli/node_modules/merge-descriptors Completed in 0ms
+644 silly placeDep node_modules/@angular/cli mime-db@1.54.0 OK for: mime-types@3.0.1 want: ^1.54.0
+645 timing idealTree:node_modules/@angular/cli/node_modules/mime-types Completed in 1ms
+646 timing idealTree:node_modules/@angular/cli/node_modules/mime-db Completed in 0ms
+647 timing idealTree:node_modules/@angular/cli/node_modules/ms Completed in 0ms
+648 timing idealTree:node_modules/@angular/cli/node_modules/mute-stream Completed in 0ms
+649 timing idealTree:node_modules/@angular/cli/node_modules/negotiator Completed in 0ms
+650 silly placeDep node_modules/@angular/cli hosted-git-info@9.0.2 OK for: npm-package-arg@13.0.0 want: ^9.0.0
+651 silly placeDep node_modules/@angular/cli proc-log@5.0.0 OK for: npm-package-arg@13.0.0 want: ^5.0.0
+652 silly placeDep node_modules/@angular/cli validate-npm-package-name@6.0.2 OK for: npm-package-arg@13.0.0 want: ^6.0.0
+653 silly fetch manifest lru-cache@^11.1.0
+654 http fetch GET 200 https://registry.npmjs.org/lru-cache 31ms (cache miss)
+655 timing idealTree:node_modules/@angular/cli/node_modules/npm-package-arg Completed in 37ms
+656 silly placeDep node_modules/@angular/cli lru-cache@11.2.2 OK for: hosted-git-info@9.0.2 want: ^11.1.0
+657 timing idealTree:node_modules/@angular/cli/node_modules/hosted-git-info Completed in 2ms
+658 timing idealTree:node_modules/@angular/cli/node_modules/lru-cache Completed in 0ms
+659 timing idealTree:node_modules/@angular/cli/node_modules/object-assign Completed in 0ms
+660 silly placeDep node_modules/@angular/cli ee-first@1.1.1 OK for: on-finished@2.4.1 want: 1.1.1
+661 timing idealTree:node_modules/@angular/cli/node_modules/on-finished Completed in 1ms
+662 timing idealTree:node_modules/@angular/cli/node_modules/ee-first Completed in 0ms
+663 silly placeDep node_modules/@angular/cli wrappy@1.0.2 OK for: once@1.4.0 want: 1
+664 timing idealTree:node_modules/@angular/cli/node_modules/once Completed in 1ms
+665 silly placeDep node_modules/@angular/cli chalk@5.6.2 OK for: ora@8.2.0 want: ^5.3.0
+666 silly placeDep node_modules/@angular/cli cli-spinners@2.9.2 OK for: ora@8.2.0 want: ^2.9.2
+667 silly placeDep node_modules/@angular/cli is-interactive@2.0.0 OK for: ora@8.2.0 want: ^2.0.0
+668 silly placeDep node_modules/@angular/cli is-unicode-supported@2.1.0 OK for: ora@8.2.0 want: ^2.0.0
+669 silly placeDep node_modules/@angular/cli log-symbols@6.0.0 OK for: ora@8.2.0 want: ^6.0.0
+670 silly placeDep node_modules/@angular/cli stdin-discarder@0.2.2 OK for: ora@8.2.0 want: ^0.2.2
+671 silly fetch manifest is-unicode-supported@^1.3.0
+672 timing idealTree:node_modules/@angular/cli/node_modules/ora Completed in 7ms
+673 timing idealTree:node_modules/@angular/cli/node_modules/chalk Completed in 0ms
+674 timing idealTree:node_modules/@angular/cli/node_modules/cli-spinners Completed in 0ms
+675 timing idealTree:node_modules/@angular/cli/node_modules/is-interactive Completed in 0ms
+676 timing idealTree:node_modules/@angular/cli/node_modules/is-unicode-supported Completed in 0ms
+677 silly placeDep node_modules/@angular/cli/node_modules/log-symbols is-unicode-supported@1.3.0 OK for: log-symbols@6.0.0 want: ^1.3.0
+678 timing idealTree:node_modules/@angular/cli/node_modules/log-symbols Completed in 1ms
+679 silly placeDep node_modules/@angular/cli @npmcli/git@6.0.3 OK for: pacote@21.0.0 want: ^6.0.0
+680 silly placeDep node_modules/@angular/cli @npmcli/installed-package-contents@3.0.0 OK for: pacote@21.0.0 want: ^3.0.0
+681 silly placeDep node_modules/@angular/cli @npmcli/package-json@6.2.0 OK for: pacote@21.0.0 want: ^6.0.0
+682 silly placeDep node_modules/@angular/cli @npmcli/promise-spawn@8.0.3 OK for: pacote@21.0.0 want: ^8.0.0
+683 silly placeDep node_modules/@angular/cli @npmcli/run-script@9.1.0 OK for: pacote@21.0.0 want: ^9.0.0
+684 silly placeDep node_modules/@angular/cli cacache@19.0.1 OK for: pacote@21.0.0 want: ^19.0.0
+685 silly placeDep node_modules/@angular/cli fs-minipass@3.0.3 OK for: pacote@21.0.0 want: ^3.0.0
+686 silly placeDep node_modules/@angular/cli minipass@7.1.2 OK for: pacote@21.0.0 want: ^7.0.2
+687 silly placeDep node_modules/@angular/cli/node_modules/pacote npm-package-arg@12.0.2 OK for: pacote@21.0.0 want: ^12.0.0
+688 silly placeDep node_modules/@angular/cli npm-packlist@10.0.3 OK for: pacote@21.0.0 want: ^10.0.0
+689 silly placeDep node_modules/@angular/cli npm-pick-manifest@10.0.0 OK for: pacote@21.0.0 want: ^10.0.0
+690 silly placeDep node_modules/@angular/cli npm-registry-fetch@18.0.2 OK for: pacote@21.0.0 want: ^18.0.0
+691 silly placeDep node_modules/@angular/cli promise-retry@2.0.1 OK for: pacote@21.0.0 want: ^2.0.1
+692 silly placeDep node_modules/@angular/cli sigstore@3.1.0 OK for: pacote@21.0.0 want: ^3.0.0
+693 silly placeDep node_modules/@angular/cli ssri@12.0.0 OK for: pacote@21.0.0 want: ^12.0.0
+694 silly placeDep node_modules/@angular/cli tar@6.2.1 OK for: pacote@21.0.0 want: ^6.1.11
+695 silly fetch manifest which@^5.0.0
+696 silly fetch manifest lru-cache@^10.0.1
+697 silly fetch manifest npm-bundled@^4.0.0
+698 silly fetch manifest npm-normalize-package-bin@^4.0.0
+699 silly fetch manifest glob@^10.2.2
+700 silly fetch manifest hosted-git-info@^8.0.0
+701 silly fetch manifest validate-npm-package-license@^3.0.4
+702 silly fetch manifest json-parse-even-better-errors@^4.0.0
+703 silly fetch manifest node-gyp@^11.0.0
+704 silly fetch manifest @npmcli/node-gyp@^4.0.0
+705 silly fetch manifest tar@^7.4.3
+706 silly fetch manifest p-map@^7.0.2
+707 silly fetch manifest @npmcli/fs@^4.0.0
+708 silly fetch manifest minipass-flush@^1.0.5
+709 silly fetch manifest unique-filename@^4.0.0
+710 silly fetch manifest minipass-collect@^2.0.1
+711 silly fetch manifest minipass-pipeline@^1.2.4
+712 silly fetch manifest ignore-walk@^8.0.0
+713 silly fetch manifest proc-log@^6.0.0
+714 silly fetch manifest npm-install-checks@^7.1.0
+715 silly fetch manifest minizlib@^3.0.1
+716 silly fetch manifest jsonparse@^1.3.1
+717 silly fetch manifest @npmcli/redact@^3.0.0
+718 silly fetch manifest minipass-fetch@^4.0.0
+719 silly fetch manifest make-fetch-happen@^14.0.0
+720 silly fetch manifest err-code@^2.0.2
+721 silly fetch manifest retry@^0.12.0
+722 silly fetch manifest @sigstore/tuf@^3.1.0
+723 silly fetch manifest @sigstore/core@^2.0.0
+724 silly fetch manifest @sigstore/sign@^3.1.0
+725 silly fetch manifest @sigstore/bundle@^3.1.0
+726 silly fetch manifest @sigstore/verify@^2.1.0
+727 silly fetch manifest @sigstore/protobuf-specs@^0.4.0
+728 silly fetch manifest chownr@^2.0.0
+729 silly fetch manifest mkdirp@^1.0.3
+730 silly fetch manifest yallist@^4.0.0
+731 silly fetch manifest minipass@^5.0.0
+732 silly fetch manifest minizlib@^2.1.1
+733 silly fetch manifest fs-minipass@^2.0.0
+734 http fetch GET 200 https://registry.npmjs.org/validate-npm-package-license 155ms (cache miss)
+735 http fetch GET 200 https://registry.npmjs.org/minipass-pipeline 150ms (cache miss)
+736 http fetch GET 200 https://registry.npmjs.org/npm-install-checks 149ms (cache miss)
+737 http fetch GET 200 https://registry.npmjs.org/unique-filename 154ms (cache miss)
+738 http fetch GET 200 https://registry.npmjs.org/npm-normalize-package-bin 162ms (cache miss)
+739 http fetch GET 200 https://registry.npmjs.org/minipass-collect 154ms (cache miss)
+740 http fetch GET 200 https://registry.npmjs.org/minipass-flush 156ms (cache miss)
+741 http fetch GET 200 https://registry.npmjs.org/@npmcli%2fnode-gyp 158ms (cache miss)
+742 http fetch GET 200 https://registry.npmjs.org/ignore-walk 154ms (cache miss)
+743 http fetch GET 200 https://registry.npmjs.org/npm-bundled 166ms (cache miss)
+744 http fetch GET 200 https://registry.npmjs.org/@npmcli%2ffs 159ms (cache miss)
+745 http fetch GET 200 https://registry.npmjs.org/p-map 164ms (cache miss)
+746 http fetch GET 200 https://registry.npmjs.org/json-parse-even-better-errors 168ms (cache miss)
+747 http fetch GET 200 https://registry.npmjs.org/jsonparse 159ms (cache miss)
+748 http fetch GET 200 https://registry.npmjs.org/minizlib 161ms (cache miss)
+749 http fetch GET 200 https://registry.npmjs.org/@npmcli%2fredact 161ms (cache miss)
+750 http fetch GET 200 https://registry.npmjs.org/err-code 160ms (cache miss)
+751 http fetch GET 200 https://registry.npmjs.org/retry 160ms (cache miss)
+752 http fetch GET 200 https://registry.npmjs.org/chownr 156ms (cache miss)
+753 http fetch GET 200 https://registry.npmjs.org/minipass-fetch 166ms (cache miss)
+754 http fetch GET 200 https://registry.npmjs.org/yallist 165ms (cache miss)
+755 http fetch GET 200 https://registry.npmjs.org/node-gyp 184ms (cache miss)
+756 http fetch GET 200 https://registry.npmjs.org/mkdirp 169ms (cache miss)
+757 http fetch GET 200 https://registry.npmjs.org/glob 190ms (cache miss)
+758 http fetch GET 200 https://registry.npmjs.org/@sigstore%2fcore 178ms (cache miss)
+759 http fetch GET 200 https://registry.npmjs.org/minizlib 172ms (cache miss)
+760 http fetch GET 200 https://registry.npmjs.org/make-fetch-happen 181ms (cache miss)
+761 http fetch GET 200 https://registry.npmjs.org/@sigstore%2ftuf 181ms (cache miss)
+762 http fetch GET 200 https://registry.npmjs.org/@sigstore%2fverify 181ms (cache miss)
+763 http fetch GET 200 https://registry.npmjs.org/@sigstore%2fprotobuf-specs 346ms (cache miss)
+764 http fetch GET 200 https://registry.npmjs.org/@sigstore%2fbundle 427ms (cache miss)
+765 http fetch GET 200 https://registry.npmjs.org/@sigstore%2fsign 961ms (cache miss)
+766 timing idealTree:node_modules/@angular/cli/node_modules/pacote Completed in 1015ms
+767 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/git lru-cache@10.4.3 OK for: @npmcli/git@6.0.3 want: ^10.0.1
+768 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/git which@5.0.0 OK for: @npmcli/git@6.0.3 want: ^5.0.0
+769 silly fetch manifest isexe@^3.1.1
+770 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/git Completed in 4ms
+771 silly placeDep node_modules/@angular/cli npm-bundled@4.0.0 OK for: @npmcli/installed-package-contents@3.0.0 want: ^4.0.0
+772 silly placeDep node_modules/@angular/cli npm-normalize-package-bin@4.0.0 OK for: @npmcli/installed-package-contents@3.0.0 want: ^4.0.0
+773 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/installed-package-contents Completed in 6ms
+774 silly placeDep node_modules/@angular/cli glob@10.4.5 OK for: @npmcli/package-json@6.2.0 want: ^10.2.2
+775 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/package-json hosted-git-info@8.1.0 OK for: @npmcli/package-json@6.2.0 want: ^8.0.0
+776 silly placeDep node_modules/@angular/cli json-parse-even-better-errors@4.0.0 OK for: @npmcli/package-json@6.2.0 want: ^4.0.0
+777 silly placeDep node_modules/@angular/cli validate-npm-package-license@3.0.4 OK for: @npmcli/package-json@6.2.0 want: ^3.0.4
+778 silly fetch manifest jackspeak@^3.1.2
+779 silly fetch manifest minimatch@^9.0.4
+780 silly fetch manifest path-scurry@^1.11.1
+781 silly fetch manifest foreground-child@^3.1.0
+782 silly fetch manifest package-json-from-dist@^1.0.0
+783 silly fetch manifest spdx-correct@^3.0.0
+784 silly fetch manifest spdx-expression-parse@^3.0.0
+785 http fetch GET 200 https://registry.npmjs.org/jackspeak 41ms (cache miss)
+786 http fetch GET 200 https://registry.npmjs.org/package-json-from-dist 79ms (cache miss)
+787 http fetch GET 200 https://registry.npmjs.org/foreground-child 81ms (cache miss)
+788 http fetch GET 200 https://registry.npmjs.org/spdx-expression-parse 78ms (cache miss)
+789 http fetch GET 200 https://registry.npmjs.org/spdx-correct 81ms (cache miss)
+790 http fetch GET 200 https://registry.npmjs.org/path-scurry 85ms (cache miss)
+791 http fetch GET 200 https://registry.npmjs.org/minimatch 87ms (cache miss)
+792 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/package-json Completed in 100ms
+793 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/promise-spawn which@5.0.0 OK for: @npmcli/promise-spawn@8.0.3 want: ^5.0.0
+794 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/promise-spawn Completed in 2ms
+795 silly placeDep node_modules/@angular/cli @npmcli/node-gyp@4.0.0 OK for: @npmcli/run-script@9.1.0 want: ^4.0.0
+796 silly placeDep node_modules/@angular/cli node-gyp@11.5.0 OK for: @npmcli/run-script@9.1.0 want: ^11.0.0
+797 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/run-script which@5.0.0 OK for: @npmcli/run-script@9.1.0 want: ^5.0.0
+798 silly fetch manifest nopt@^8.0.0
+799 silly fetch manifest env-paths@^2.2.0
+800 silly fetch manifest tinyglobby@^0.2.12
+801 silly fetch manifest graceful-fs@^4.2.6
+802 silly fetch manifest make-fetch-happen@^14.0.3
+803 silly fetch manifest exponential-backoff@^3.1.1
+804 http fetch GET 200 https://registry.npmjs.org/nopt 35ms (cache miss)
+805 http fetch GET 200 https://registry.npmjs.org/env-paths 48ms (cache miss)
+806 http fetch GET 200 https://registry.npmjs.org/tinyglobby 47ms (cache miss)
+807 http fetch GET 200 https://registry.npmjs.org/graceful-fs 47ms (cache miss)
+808 http fetch GET 200 https://registry.npmjs.org/exponential-backoff 48ms (cache miss)
+809 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/run-script Completed in 58ms
+810 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/node-gyp Completed in 0ms
+811 silly placeDep node_modules/@angular/cli @npmcli/fs@4.0.0 OK for: cacache@19.0.1 want: ^4.0.0
+812 silly placeDep node_modules/@angular/cli/node_modules/cacache lru-cache@10.4.3 OK for: cacache@19.0.1 want: ^10.0.1
+813 silly placeDep node_modules/@angular/cli minipass-collect@2.0.1 OK for: cacache@19.0.1 want: ^2.0.1
+814 silly placeDep node_modules/@angular/cli minipass-flush@1.0.5 OK for: cacache@19.0.1 want: ^1.0.5
+815 silly placeDep node_modules/@angular/cli minipass-pipeline@1.2.4 OK for: cacache@19.0.1 want: ^1.2.4
+816 silly placeDep node_modules/@angular/cli p-map@7.0.4 OK for: cacache@19.0.1 want: ^7.0.2
+817 silly placeDep node_modules/@angular/cli/node_modules/cacache tar@7.5.2 OK for: cacache@19.0.1 want: ^7.4.3
+818 silly placeDep node_modules/@angular/cli unique-filename@4.0.0 OK for: cacache@19.0.1 want: ^4.0.0
+819 silly fetch manifest minipass@^3.0.0
+820 silly fetch manifest @isaacs/fs-minipass@^4.0.0
+821 silly fetch manifest chownr@^3.0.0
+822 silly fetch manifest minizlib@^3.1.0
+823 silly fetch manifest yallist@^5.0.0
+824 silly fetch manifest unique-slug@^5.0.0
+825 http fetch GET 200 https://registry.npmjs.org/unique-slug 30ms (cache miss)
+826 http fetch GET 200 https://registry.npmjs.org/@isaacs%2ffs-minipass 68ms (cache miss)
+827 timing idealTree:node_modules/@angular/cli/node_modules/cacache Completed in 81ms
+828 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/fs Completed in 0ms
+829 timing idealTree:node_modules/@angular/cli/node_modules/fs-minipass Completed in 0ms
+830 silly placeDep node_modules/@angular/cli foreground-child@3.3.1 OK for: glob@10.4.5 want: ^3.1.0
+831 silly placeDep node_modules/@angular/cli jackspeak@3.4.3 OK for: glob@10.4.5 want: ^3.1.2
+832 silly placeDep node_modules/@angular/cli minimatch@9.0.5 OK for: glob@10.4.5 want: ^9.0.4
+833 silly placeDep node_modules/@angular/cli package-json-from-dist@1.0.1 OK for: glob@10.4.5 want: ^1.0.0
+834 silly placeDep node_modules/@angular/cli path-scurry@1.11.1 OK for: glob@10.4.5 want: ^1.11.1
+835 silly fetch manifest @isaacs/cliui@^8.0.2
+836 silly fetch manifest @pkgjs/parseargs@^0.11.0
+837 silly fetch manifest brace-expansion@^2.0.1
+838 silly fetch manifest lru-cache@^10.2.0
+839 http fetch GET 200 https://registry.npmjs.org/brace-expansion 44ms (cache miss)
+840 http fetch GET 200 https://registry.npmjs.org/@isaacs%2fcliui 47ms (cache miss)
+841 http fetch GET 200 https://registry.npmjs.org/@pkgjs%2fparseargs 53ms (cache miss)
+842 timing idealTree:node_modules/@angular/cli/node_modules/glob Completed in 64ms
+843 timing idealTree:node_modules/@angular/cli/node_modules/foreground-child Completed in 0ms
+844 silly placeDep node_modules/@angular/cli @isaacs/cliui@8.0.2 OK for: jackspeak@3.4.3 want: ^8.0.2
+845 silly placeDep node_modules/@angular/cli @pkgjs/parseargs@0.11.0 OK for: jackspeak@3.4.3 want: ^0.11.0
+846 silly fetch manifest string-width@^5.1.2
+847 silly fetch manifest string-width-cjs@npm:string-width@^4.2.0
+848 silly fetch manifest strip-ansi-cjs@npm:strip-ansi@^6.0.1
+849 silly fetch manifest wrap-ansi@^8.1.0
+850 silly fetch manifest wrap-ansi-cjs@npm:wrap-ansi@^7.0.0
+851 timing idealTree:node_modules/@angular/cli/node_modules/jackspeak Completed in 8ms
+852 silly placeDep node_modules/@angular/cli/node_modules/@isaacs/cliui string-width@5.1.2 OK for: @isaacs/cliui@8.0.2 want: ^5.1.2
+853 silly placeDep node_modules/@angular/cli string-width-cjs@4.2.3 OK for: @isaacs/cliui@8.0.2 want: npm:string-width@^4.2.0
+854 silly placeDep node_modules/@angular/cli strip-ansi-cjs@6.0.1 OK for: @isaacs/cliui@8.0.2 want: npm:strip-ansi@^6.0.1
+855 silly placeDep node_modules/@angular/cli/node_modules/@isaacs/cliui wrap-ansi@8.1.0 OK for: @isaacs/cliui@8.0.2 want: ^8.1.0
+856 silly placeDep node_modules/@angular/cli wrap-ansi-cjs@7.0.0 OK for: @isaacs/cliui@8.0.2 want: npm:wrap-ansi@^7.0.0
+857 silly fetch manifest emoji-regex@^9.2.2
+858 silly fetch manifest eastasianwidth@^0.2.0
+859 silly fetch manifest strip-ansi@^6.0.1
+860 silly fetch manifest emoji-regex@^8.0.0
+861 silly fetch manifest is-fullwidth-code-point@^3.0.0
+862 silly fetch manifest ansi-regex@^5.0.1
+863 silly fetch manifest ansi-styles@^6.1.0
+864 http fetch GET 200 https://registry.npmjs.org/eastasianwidth 39ms (cache miss)
+865 timing idealTree:node_modules/@angular/cli/node_modules/@isaacs/cliui Completed in 51ms
+866 timing idealTree:node_modules/@angular/cli/node_modules/@pkgjs/parseargs Completed in 0ms
+867 timing idealTree:node_modules/@angular/cli/node_modules/json-parse-even-better-errors Completed in 0ms
+868 silly placeDep node_modules/@angular/cli brace-expansion@2.0.2 OK for: minimatch@9.0.5 want: ^2.0.1
+869 silly fetch manifest balanced-match@^1.0.0
+870 http fetch GET 200 https://registry.npmjs.org/balanced-match 28ms (cache miss)
+871 timing idealTree:node_modules/@angular/cli/node_modules/minimatch Completed in 30ms
+872 silly placeDep node_modules/@angular/cli balanced-match@1.0.2 OK for: brace-expansion@2.0.2 want: ^1.0.0
+873 timing idealTree:node_modules/@angular/cli/node_modules/brace-expansion Completed in 1ms
+874 timing idealTree:node_modules/@angular/cli/node_modules/balanced-match Completed in 0ms
+875 timing idealTree:node_modules/@angular/cli/node_modules/minipass Completed in 0ms
+876 timing idealTree:node_modules/@angular/cli/node_modules/minipass-collect Completed in 0ms
+877 silly placeDep node_modules/@angular/cli/node_modules/minipass-flush minipass@3.3.6 OK for: minipass-flush@1.0.5 want: ^3.0.0
+878 timing idealTree:node_modules/@angular/cli/node_modules/minipass-flush Completed in 1ms
+879 silly placeDep node_modules/@angular/cli/node_modules/minipass-pipeline minipass@3.3.6 OK for: minipass-pipeline@1.2.4 want: ^3.0.0
+880 timing idealTree:node_modules/@angular/cli/node_modules/minipass-pipeline Completed in 2ms
+881 silly placeDep node_modules/@angular/cli env-paths@2.2.1 OK for: node-gyp@11.5.0 want: ^2.2.0
+882 silly placeDep node_modules/@angular/cli exponential-backoff@3.1.3 OK for: node-gyp@11.5.0 want: ^3.1.1
+883 silly placeDep node_modules/@angular/cli graceful-fs@4.2.11 OK for: node-gyp@11.5.0 want: ^4.2.6
+884 silly placeDep node_modules/@angular/cli make-fetch-happen@14.0.3 OK for: node-gyp@11.5.0 want: ^14.0.3
+885 silly placeDep node_modules/@angular/cli nopt@8.1.0 OK for: node-gyp@11.5.0 want: ^8.0.0
+886 silly placeDep node_modules/@angular/cli/node_modules/node-gyp tar@7.5.2 OK for: node-gyp@11.5.0 want: ^7.4.3
+887 silly placeDep node_modules/@angular/cli tinyglobby@0.2.15 OK for: node-gyp@11.5.0 want: ^0.2.12
+888 silly placeDep node_modules/@angular/cli/node_modules/node-gyp which@5.0.0 OK for: node-gyp@11.5.0 want: ^5.0.0
+889 silly fetch manifest @npmcli/agent@^3.0.0
+890 silly fetch manifest http-cache-semantics@^4.1.1
+891 silly fetch manifest abbrev@^3.0.0
+892 silly fetch manifest fdir@^6.5.0
+893 http fetch GET 200 https://registry.npmjs.org/abbrev 36ms (cache miss)
+894 http fetch GET 200 https://registry.npmjs.org/http-cache-semantics 39ms (cache miss)
+895 http fetch GET 200 https://registry.npmjs.org/fdir 38ms (cache miss)
+896 http fetch GET 200 https://registry.npmjs.org/@npmcli%2fagent 222ms (cache miss)
+897 timing idealTree:node_modules/@angular/cli/node_modules/node-gyp Completed in 232ms
+898 timing idealTree:node_modules/@angular/cli/node_modules/env-paths Completed in 0ms
+899 timing idealTree:node_modules/@angular/cli/node_modules/exponential-backoff Completed in 0ms
+900 timing idealTree:node_modules/@angular/cli/node_modules/graceful-fs Completed in 0ms
+901 silly placeDep node_modules/@angular/cli @npmcli/agent@3.0.0 OK for: make-fetch-happen@14.0.3 want: ^3.0.0
+902 silly placeDep node_modules/@angular/cli http-cache-semantics@4.2.0 OK for: make-fetch-happen@14.0.3 want: ^4.1.1
+903 silly placeDep node_modules/@angular/cli minipass-fetch@4.0.1 OK for: make-fetch-happen@14.0.3 want: ^4.0.0
+904 silly fetch manifest agent-base@^7.1.0
+905 silly fetch manifest http-proxy-agent@^7.0.0
+906 silly fetch manifest https-proxy-agent@^7.0.1
+907 silly fetch manifest socks-proxy-agent@^8.0.3
+908 silly fetch manifest minipass-sized@^1.0.3
+909 silly fetch manifest encoding@^0.1.13
+910 http fetch GET 200 https://registry.npmjs.org/agent-base 46ms (cache miss)
+911 http fetch GET 200 https://registry.npmjs.org/http-proxy-agent 46ms (cache miss)
+912 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent 47ms (cache miss)
+913 http fetch GET 200 https://registry.npmjs.org/encoding 48ms (cache miss)
+914 http fetch GET 200 https://registry.npmjs.org/socks-proxy-agent 51ms (cache miss)
+915 http fetch GET 200 https://registry.npmjs.org/minipass-sized 53ms (cache miss)
+916 timing idealTree:node_modules/@angular/cli/node_modules/make-fetch-happen Completed in 61ms
+917 silly placeDep node_modules/@angular/cli agent-base@7.1.4 OK for: @npmcli/agent@3.0.0 want: ^7.1.0
+918 silly placeDep node_modules/@angular/cli http-proxy-agent@7.0.2 OK for: @npmcli/agent@3.0.0 want: ^7.0.0
+919 silly placeDep node_modules/@angular/cli https-proxy-agent@7.0.6 OK for: @npmcli/agent@3.0.0 want: ^7.0.1
+920 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/agent lru-cache@10.4.3 OK for: @npmcli/agent@3.0.0 want: ^10.0.1
+921 silly placeDep node_modules/@angular/cli socks-proxy-agent@8.0.5 OK for: @npmcli/agent@3.0.0 want: ^8.0.3
+922 silly fetch manifest socks@^2.8.3
+923 http fetch GET 200 https://registry.npmjs.org/socks 26ms (cache miss)
+924 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/agent Completed in 37ms
+925 timing idealTree:node_modules/@angular/cli/node_modules/agent-base Completed in 0ms
+926 timing idealTree:node_modules/@angular/cli/node_modules/http-cache-semantics Completed in 0ms
+927 timing idealTree:node_modules/@angular/cli/node_modules/http-proxy-agent Completed in 0ms
+928 timing idealTree:node_modules/@angular/cli/node_modules/https-proxy-agent Completed in 0ms
+929 silly placeDep node_modules/@angular/cli encoding@0.1.13 OK for: minipass-fetch@4.0.1 want: ^0.1.13
+930 silly placeDep node_modules/@angular/cli minipass-sized@1.0.3 OK for: minipass-fetch@4.0.1 want: ^1.0.3
+931 silly placeDep node_modules/@angular/cli minizlib@3.1.0 OK for: minipass-fetch@4.0.1 want: ^3.0.1
+932 silly fetch manifest iconv-lite@^0.6.2
+933 timing idealTree:node_modules/@angular/cli/node_modules/minipass-fetch Completed in 5ms
+934 silly placeDep node_modules/@angular/cli/node_modules/encoding iconv-lite@0.6.3 OK for: encoding@0.1.13 want: ^0.6.2
+935 timing idealTree:node_modules/@angular/cli/node_modules/encoding Completed in 1ms
+936 silly placeDep node_modules/@angular/cli/node_modules/minipass-sized minipass@3.3.6 OK for: minipass-sized@1.0.3 want: ^3.0.0
+937 timing idealTree:node_modules/@angular/cli/node_modules/minipass-sized Completed in 1ms
+938 timing idealTree:node_modules/@angular/cli/node_modules/minizlib Completed in 0ms
+939 silly placeDep node_modules/@angular/cli abbrev@3.0.1 OK for: nopt@8.1.0 want: ^3.0.0
+940 timing idealTree:node_modules/@angular/cli/node_modules/nopt Completed in 1ms
+941 timing idealTree:node_modules/@angular/cli/node_modules/abbrev Completed in 0ms
+942 timing idealTree:node_modules/@angular/cli/node_modules/npm-bundled Completed in 0ms
+943 timing idealTree:node_modules/@angular/cli/node_modules/npm-normalize-package-bin Completed in 0ms
+944 silly placeDep node_modules/@angular/cli ignore-walk@8.0.0 OK for: npm-packlist@10.0.3 want: ^8.0.0
+945 silly placeDep node_modules/@angular/cli/node_modules/npm-packlist proc-log@6.0.0 OK for: npm-packlist@10.0.3 want: ^6.0.0
+946 silly fetch manifest minimatch@^10.0.3
+947 timing idealTree:node_modules/@angular/cli/node_modules/npm-packlist Completed in 7ms
+948 silly placeDep node_modules/@angular/cli/node_modules/ignore-walk minimatch@10.1.1 OK for: ignore-walk@8.0.0 want: ^10.0.3
+949 silly fetch manifest @isaacs/brace-expansion@^5.0.0
+950 http fetch GET 200 https://registry.npmjs.org/@isaacs%2fbrace-expansion 202ms (cache miss)
+951 timing idealTree:node_modules/@angular/cli/node_modules/ignore-walk Completed in 205ms
+952 silly placeDep node_modules/@angular/cli npm-install-checks@7.1.2 OK for: npm-pick-manifest@10.0.0 want: ^7.1.0
+953 silly placeDep node_modules/@angular/cli/node_modules/npm-pick-manifest npm-package-arg@12.0.2 OK for: npm-pick-manifest@10.0.0 want: ^12.0.0
+954 timing idealTree:node_modules/@angular/cli/node_modules/npm-pick-manifest Completed in 3ms
+955 timing idealTree:node_modules/@angular/cli/node_modules/npm-install-checks Completed in 0ms
+956 silly placeDep node_modules/@angular/cli @npmcli/redact@3.2.2 OK for: npm-registry-fetch@18.0.2 want: ^3.0.0
+957 silly placeDep node_modules/@angular/cli jsonparse@1.3.1 OK for: npm-registry-fetch@18.0.2 want: ^1.3.1
+958 silly placeDep node_modules/@angular/cli/node_modules/npm-registry-fetch npm-package-arg@12.0.2 OK for: npm-registry-fetch@18.0.2 want: ^12.0.0
+959 timing idealTree:node_modules/@angular/cli/node_modules/npm-registry-fetch Completed in 3ms
+960 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/redact Completed in 0ms
+961 timing idealTree:node_modules/@angular/cli/node_modules/jsonparse Completed in 0ms
+962 timing idealTree:node_modules/@angular/cli/node_modules/p-map Completed in 0ms
+963 timing idealTree:node_modules/@angular/cli/node_modules/package-json-from-dist Completed in 0ms
+964 timing idealTree:node_modules/@angular/cli/node_modules/parseurl Completed in 0ms
+965 timing idealTree:node_modules/@angular/cli/node_modules/path-key Completed in 0ms
+966 silly placeDep node_modules/@angular/cli/node_modules/path-scurry lru-cache@10.4.3 OK for: path-scurry@1.11.1 want: ^10.2.0
+967 timing idealTree:node_modules/@angular/cli/node_modules/path-scurry Completed in 1ms
+968 timing idealTree:node_modules/@angular/cli/node_modules/picomatch Completed in 0ms
+969 timing idealTree:node_modules/@angular/cli/node_modules/pkce-challenge Completed in 0ms
+970 timing idealTree:node_modules/@angular/cli/node_modules/proc-log Completed in 0ms
+971 silly placeDep node_modules/@angular/cli err-code@2.0.3 OK for: promise-retry@2.0.1 want: ^2.0.2
+972 silly placeDep node_modules/@angular/cli retry@0.12.0 OK for: promise-retry@2.0.1 want: ^0.12.0
+973 timing idealTree:node_modules/@angular/cli/node_modules/promise-retry Completed in 1ms
+974 timing idealTree:node_modules/@angular/cli/node_modules/err-code Completed in 0ms
+975 silly placeDep node_modules/@angular/cli forwarded@0.2.0 OK for: proxy-addr@2.0.7 want: 0.2.0
+976 silly placeDep node_modules/@angular/cli ipaddr.js@1.9.1 OK for: proxy-addr@2.0.7 want: 1.9.1
+977 timing idealTree:node_modules/@angular/cli/node_modules/proxy-addr Completed in 1ms
+978 timing idealTree:node_modules/@angular/cli/node_modules/forwarded Completed in 0ms
+979 timing idealTree:node_modules/@angular/cli/node_modules/ipaddr.js Completed in 0ms
+980 silly placeDep node_modules/@angular/cli side-channel@1.1.0 OK for: qs@6.14.0 want: ^1.1.0
+981 silly fetch manifest es-errors@^1.3.0
+982 silly fetch manifest object-inspect@^1.13.3
+983 silly fetch manifest side-channel-list@^1.0.0
+984 silly fetch manifest side-channel-map@^1.0.1
+985 silly fetch manifest side-channel-weakmap@^1.0.2
+986 http fetch GET 200 https://registry.npmjs.org/object-inspect 25ms (cache miss)
+987 http fetch GET 200 https://registry.npmjs.org/es-errors 33ms (cache miss)
+988 http fetch GET 200 https://registry.npmjs.org/side-channel-weakmap 38ms (cache miss)
+989 http fetch GET 200 https://registry.npmjs.org/side-channel-map 40ms (cache miss)
+990 http fetch GET 200 https://registry.npmjs.org/side-channel-list 42ms (cache miss)
+991 timing idealTree:node_modules/@angular/cli/node_modules/qs Completed in 45ms
+992 timing idealTree:node_modules/@angular/cli/node_modules/range-parser Completed in 0ms
+993 silly placeDep node_modules/@angular/cli unpipe@1.0.0 OK for: raw-body@3.0.1 want: 1.0.0
+994 timing idealTree:node_modules/@angular/cli/node_modules/raw-body Completed in 1ms
+995 timing idealTree:node_modules/@angular/cli/node_modules/require-from-string Completed in 0ms
+996 silly placeDep node_modules/@angular/cli is-core-module@2.16.1 OK for: resolve@1.22.10 want: ^2.16.0
+997 silly placeDep node_modules/@angular/cli path-parse@1.0.7 OK for: resolve@1.22.10 want: ^1.0.7
+998 silly placeDep node_modules/@angular/cli supports-preserve-symlinks-flag@1.0.0 OK for: resolve@1.22.10 want: ^1.0.0
+999 silly fetch manifest hasown@^2.0.2
+1000 http fetch GET 200 https://registry.npmjs.org/hasown 33ms (cache miss)
+1001 timing idealTree:node_modules/@angular/cli/node_modules/resolve Completed in 36ms
+1002 silly placeDep node_modules/@angular/cli hasown@2.0.2 OK for: is-core-module@2.16.1 want: ^2.0.2
+1003 silly fetch manifest function-bind@^1.1.2
+1004 http fetch GET 200 https://registry.npmjs.org/function-bind 27ms (cache miss)
+1005 timing idealTree:node_modules/@angular/cli/node_modules/is-core-module Completed in 30ms
+1006 silly placeDep node_modules/@angular/cli function-bind@1.1.2 OK for: hasown@2.0.2 want: ^1.1.2
+1007 timing idealTree:node_modules/@angular/cli/node_modules/hasown Completed in 1ms
+1008 timing idealTree:node_modules/@angular/cli/node_modules/function-bind Completed in 0ms
+1009 timing idealTree:node_modules/@angular/cli/node_modules/path-parse Completed in 0ms
+1010 silly placeDep node_modules/@angular/cli onetime@7.0.0 OK for: restore-cursor@5.1.0 want: ^7.0.0
+1011 silly fetch manifest mimic-function@^5.0.0
+1012 http fetch GET 200 https://registry.npmjs.org/mimic-function 31ms (cache miss)
+1013 timing idealTree:node_modules/@angular/cli/node_modules/restore-cursor Completed in 34ms
+1014 silly placeDep node_modules/@angular/cli mimic-function@5.0.1 OK for: onetime@7.0.0 want: ^5.0.0
+1015 timing idealTree:node_modules/@angular/cli/node_modules/onetime Completed in 2ms
+1016 timing idealTree:node_modules/@angular/cli/node_modules/mimic-function Completed in 0ms
+1017 timing idealTree:node_modules/@angular/cli/node_modules/retry Completed in 0ms
+1018 timing idealTree:node_modules/@angular/cli/node_modules/rfdc Completed in 0ms
+1019 silly placeDep node_modules/@angular/cli is-promise@4.0.0 OK for: router@2.2.0 want: ^4.0.0
+1020 silly placeDep node_modules/@angular/cli path-to-regexp@8.3.0 OK for: router@2.2.0 want: ^8.0.0
+1021 timing idealTree:node_modules/@angular/cli/node_modules/router Completed in 3ms
+1022 timing idealTree:node_modules/@angular/cli/node_modules/is-promise Completed in 0ms
+1023 timing idealTree:node_modules/@angular/cli/node_modules/path-to-regexp Completed in 0ms
+1024 silly placeDep node_modules/@angular/cli tslib@2.8.1 OK for: rxjs@7.8.2 want: ^2.1.0
+1025 timing idealTree:node_modules/@angular/cli/node_modules/rxjs Completed in 2ms
+1026 timing idealTree:node_modules/@angular/cli/node_modules/safe-buffer Completed in 0ms
+1027 timing idealTree:node_modules/@angular/cli/node_modules/safer-buffer Completed in 0ms
+1028 timing idealTree:node_modules/@angular/cli/node_modules/semver Completed in 0ms
+1029 timing idealTree:node_modules/@angular/cli/node_modules/send Completed in 0ms
+1030 timing idealTree:node_modules/@angular/cli/node_modules/serve-static Completed in 0ms
+1031 timing idealTree:node_modules/@angular/cli/node_modules/setprototypeof Completed in 0ms
+1032 silly placeDep node_modules/@angular/cli shebang-regex@3.0.0 OK for: shebang-command@2.0.0 want: ^3.0.0
+1033 timing idealTree:node_modules/@angular/cli/node_modules/shebang-command Completed in 1ms
+1034 timing idealTree:node_modules/@angular/cli/node_modules/shebang-regex Completed in 0ms
+1035 silly placeDep node_modules/@angular/cli es-errors@1.3.0 OK for: side-channel@1.1.0 want: ^1.3.0
+1036 silly placeDep node_modules/@angular/cli object-inspect@1.13.4 OK for: side-channel@1.1.0 want: ^1.13.3
+1037 silly placeDep node_modules/@angular/cli side-channel-list@1.0.0 OK for: side-channel@1.1.0 want: ^1.0.0
+1038 silly placeDep node_modules/@angular/cli side-channel-map@1.0.1 OK for: side-channel@1.1.0 want: ^1.0.1
+1039 silly placeDep node_modules/@angular/cli side-channel-weakmap@1.0.2 OK for: side-channel@1.1.0 want: ^1.0.2
+1040 silly fetch manifest call-bound@^1.0.2
+1041 silly fetch manifest get-intrinsic@^1.2.5
+1042 http fetch GET 200 https://registry.npmjs.org/get-intrinsic 31ms (cache miss)
+1043 http fetch GET 200 https://registry.npmjs.org/call-bound 38ms (cache miss)
+1044 timing idealTree:node_modules/@angular/cli/node_modules/side-channel Completed in 43ms
+1045 timing idealTree:node_modules/@angular/cli/node_modules/es-errors Completed in 0ms
+1046 timing idealTree:node_modules/@angular/cli/node_modules/object-inspect Completed in 0ms
+1047 timing idealTree:node_modules/@angular/cli/node_modules/side-channel-list Completed in 0ms
+1048 silly placeDep node_modules/@angular/cli call-bound@1.0.4 OK for: side-channel-map@1.0.1 want: ^1.0.2
+1049 silly placeDep node_modules/@angular/cli get-intrinsic@1.3.0 OK for: side-channel-map@1.0.1 want: ^1.2.5
+1050 silly fetch manifest call-bind-apply-helpers@^1.0.2
+1051 silly fetch manifest gopd@^1.2.0
+1052 silly fetch manifest get-proto@^1.0.1
+1053 silly fetch manifest has-symbols@^1.1.0
+1054 silly fetch manifest es-object-atoms@^1.1.1
+1055 silly fetch manifest math-intrinsics@^1.1.0
+1056 silly fetch manifest es-define-property@^1.0.1
+1057 http fetch GET 200 https://registry.npmjs.org/es-object-atoms 32ms (cache miss)
+1058 http fetch GET 200 https://registry.npmjs.org/has-symbols 35ms (cache miss)
+1059 http fetch GET 200 https://registry.npmjs.org/get-proto 37ms (cache miss)
+1060 http fetch GET 200 https://registry.npmjs.org/gopd 39ms (cache miss)
+1061 http fetch GET 200 https://registry.npmjs.org/es-define-property 37ms (cache miss)
+1062 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers 42ms (cache miss)
+1063 http fetch GET 200 https://registry.npmjs.org/math-intrinsics 45ms (cache miss)
+1064 timing idealTree:node_modules/@angular/cli/node_modules/side-channel-map Completed in 53ms
+1065 silly placeDep node_modules/@angular/cli call-bind-apply-helpers@1.0.2 OK for: call-bound@1.0.4 want: ^1.0.2
+1066 timing idealTree:node_modules/@angular/cli/node_modules/call-bound Completed in 2ms
+1067 timing idealTree:node_modules/@angular/cli/node_modules/call-bind-apply-helpers Completed in 0ms
+1068 silly placeDep node_modules/@angular/cli es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+1069 silly placeDep node_modules/@angular/cli es-object-atoms@1.1.1 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+1070 silly placeDep node_modules/@angular/cli get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+1071 silly placeDep node_modules/@angular/cli gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+1072 silly placeDep node_modules/@angular/cli has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+1073 silly placeDep node_modules/@angular/cli math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+1074 silly fetch manifest dunder-proto@^1.0.1
+1075 http fetch GET 200 https://registry.npmjs.org/dunder-proto 35ms (cache miss)
+1076 timing idealTree:node_modules/@angular/cli/node_modules/get-intrinsic Completed in 42ms
+1077 timing idealTree:node_modules/@angular/cli/node_modules/es-define-property Completed in 0ms
+1078 timing idealTree:node_modules/@angular/cli/node_modules/es-object-atoms Completed in 0ms
+1079 silly placeDep node_modules/@angular/cli dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+1080 timing idealTree:node_modules/@angular/cli/node_modules/get-proto Completed in 1ms
+1081 timing idealTree:node_modules/@angular/cli/node_modules/dunder-proto Completed in 0ms
+1082 timing idealTree:node_modules/@angular/cli/node_modules/gopd Completed in 0ms
+1083 timing idealTree:node_modules/@angular/cli/node_modules/has-symbols Completed in 0ms
+1084 timing idealTree:node_modules/@angular/cli/node_modules/math-intrinsics Completed in 0ms
+1085 timing idealTree:node_modules/@angular/cli/node_modules/side-channel-weakmap Completed in 0ms
+1086 timing idealTree:node_modules/@angular/cli/node_modules/signal-exit Completed in 0ms
+1087 silly placeDep node_modules/@angular/cli @sigstore/bundle@3.1.0 OK for: sigstore@3.1.0 want: ^3.1.0
+1088 silly placeDep node_modules/@angular/cli @sigstore/core@2.0.0 OK for: sigstore@3.1.0 want: ^2.0.0
+1089 silly placeDep node_modules/@angular/cli @sigstore/protobuf-specs@0.4.3 OK for: sigstore@3.1.0 want: ^0.4.0
+1090 silly placeDep node_modules/@angular/cli @sigstore/sign@3.1.0 OK for: sigstore@3.1.0 want: ^3.1.0
+1091 silly placeDep node_modules/@angular/cli @sigstore/tuf@3.1.1 OK for: sigstore@3.1.0 want: ^3.1.0
+1092 silly placeDep node_modules/@angular/cli @sigstore/verify@2.1.1 OK for: sigstore@3.1.0 want: ^2.1.0
+1093 silly fetch manifest tuf-js@^3.0.1
+1094 http fetch GET 200 https://registry.npmjs.org/tuf-js 24ms (cache miss)
+1095 timing idealTree:node_modules/@angular/cli/node_modules/sigstore Completed in 34ms
+1096 timing idealTree:node_modules/@angular/cli/node_modules/@sigstore/bundle Completed in 0ms
+1097 timing idealTree:node_modules/@angular/cli/node_modules/@sigstore/core Completed in 0ms
+1098 timing idealTree:node_modules/@angular/cli/node_modules/@sigstore/protobuf-specs Completed in 0ms
+1099 timing idealTree:node_modules/@angular/cli/node_modules/@sigstore/sign Completed in 0ms
+1100 silly placeDep node_modules/@angular/cli tuf-js@3.1.0 OK for: @sigstore/tuf@3.1.1 want: ^3.0.1
+1101 silly fetch manifest @tufjs/models@3.0.1
+1102 http fetch GET 200 https://registry.npmjs.org/@tufjs%2fmodels 63ms (cache miss)
+1103 timing idealTree:node_modules/@angular/cli/node_modules/@sigstore/tuf Completed in 66ms
+1104 timing idealTree:node_modules/@angular/cli/node_modules/@sigstore/verify Completed in 0ms
+1105 silly placeDep node_modules/@angular/cli ansi-styles@6.2.3 OK for: slice-ansi@5.0.0 want: ^6.0.0
+1106 silly placeDep node_modules/@angular/cli is-fullwidth-code-point@4.0.0 OK for: slice-ansi@5.0.0 want: ^4.0.0
+1107 timing idealTree:node_modules/@angular/cli/node_modules/slice-ansi Completed in 6ms
+1108 timing idealTree:node_modules/@angular/cli/node_modules/ansi-styles Completed in 0ms
+1109 timing idealTree:node_modules/@angular/cli/node_modules/is-fullwidth-code-point Completed in 0ms
+1110 silly placeDep node_modules/@angular/cli socks@2.8.7 OK for: socks-proxy-agent@8.0.5 want: ^2.8.3
+1111 silly fetch manifest ip-address@^10.0.1
+1112 silly fetch manifest smart-buffer@^4.2.0
+1113 http fetch GET 200 https://registry.npmjs.org/ip-address 30ms (cache miss)
+1114 http fetch GET 200 https://registry.npmjs.org/smart-buffer 39ms (cache miss)
+1115 timing idealTree:node_modules/@angular/cli/node_modules/socks-proxy-agent Completed in 46ms
+1116 silly placeDep node_modules/@angular/cli ip-address@10.1.0 OK for: socks@2.8.7 want: ^10.0.1
+1117 silly placeDep node_modules/@angular/cli smart-buffer@4.2.0 OK for: socks@2.8.7 want: ^4.2.0
+1118 timing idealTree:node_modules/@angular/cli/node_modules/socks Completed in 3ms
+1119 timing idealTree:node_modules/@angular/cli/node_modules/ip-address Completed in 0ms
+1120 timing idealTree:node_modules/@angular/cli/node_modules/smart-buffer Completed in 1ms
+1121 timing idealTree:node_modules/@angular/cli/node_modules/source-map Completed in 0ms
+1122 timing idealTree:node_modules/@angular/cli/node_modules/ssri Completed in 0ms
+1123 timing idealTree:node_modules/@angular/cli/node_modules/statuses Completed in 0ms
+1124 timing idealTree:node_modules/@angular/cli/node_modules/stdin-discarder Completed in 0ms
+1125 silly placeDep node_modules/@angular/cli emoji-regex@10.6.0 OK for: string-width@7.2.0 want: ^10.3.0
+1126 silly placeDep node_modules/@angular/cli get-east-asian-width@1.4.0 OK for: string-width@7.2.0 want: ^1.0.0
+1127 timing idealTree:node_modules/@angular/cli/node_modules/string-width Completed in 4ms
+1128 timing idealTree:node_modules/@angular/cli/node_modules/emoji-regex Completed in 0ms
+1129 timing idealTree:node_modules/@angular/cli/node_modules/get-east-asian-width Completed in 0ms
+1130 silly placeDep node_modules/@angular/cli/node_modules/string-width-cjs emoji-regex@8.0.0 OK for: string-width@4.2.3 want: ^8.0.0
+1131 silly placeDep node_modules/@angular/cli/node_modules/string-width-cjs is-fullwidth-code-point@3.0.0 OK for: string-width@4.2.3 want: ^3.0.0
+1132 silly placeDep node_modules/@angular/cli/node_modules/string-width-cjs strip-ansi@6.0.1 OK for: string-width@4.2.3 want: ^6.0.1
+1133 timing idealTree:node_modules/@angular/cli/node_modules/string-width-cjs Completed in 4ms
+1134 silly placeDep node_modules/@angular/cli ansi-regex@6.2.2 OK for: strip-ansi@7.1.2 want: ^6.0.1
+1135 timing idealTree:node_modules/@angular/cli/node_modules/strip-ansi Completed in 1ms
+1136 timing idealTree:node_modules/@angular/cli/node_modules/ansi-regex Completed in 0ms
+1137 silly placeDep node_modules/@angular/cli/node_modules/strip-ansi-cjs ansi-regex@5.0.1 OK for: strip-ansi@6.0.1 want: ^5.0.1
+1138 timing idealTree:node_modules/@angular/cli/node_modules/strip-ansi-cjs Completed in 1ms
+1139 timing idealTree:node_modules/@angular/cli/node_modules/supports-preserve-symlinks-flag Completed in 0ms
+1140 silly placeDep node_modules/@angular/cli chownr@2.0.0 OK for: tar@6.2.1 want: ^2.0.0
+1141 silly placeDep node_modules/@angular/cli/node_modules/tar fs-minipass@2.1.0 OK for: tar@6.2.1 want: ^2.0.0
+1142 silly placeDep node_modules/@angular/cli/node_modules/tar minipass@5.0.0 OK for: tar@6.2.1 want: ^5.0.0
+1143 silly placeDep node_modules/@angular/cli/node_modules/tar minizlib@2.1.2 OK for: tar@6.2.1 want: ^2.1.1
+1144 silly placeDep node_modules/@angular/cli mkdirp@1.0.4 OK for: tar@6.2.1 want: ^1.0.3
+1145 silly placeDep node_modules/@angular/cli yallist@4.0.0 OK for: tar@6.2.1 want: ^4.0.0
+1146 timing idealTree:node_modules/@angular/cli/node_modules/tar Completed in 7ms
+1147 timing idealTree:node_modules/@angular/cli/node_modules/chownr Completed in 0ms
+1148 timing idealTree:node_modules/@angular/cli/node_modules/mkdirp Completed in 0ms
+1149 silly fetch manifest picomatch@^4.0.3
+1150 silly placeDep node_modules/@angular/cli fdir@6.5.0 OK for: tinyglobby@0.2.15 want: ^6.5.0
+1151 timing idealTree:node_modules/@angular/cli/node_modules/tinyglobby Completed in 4ms
+1152 timing idealTree:node_modules/@angular/cli/node_modules/fdir Completed in 0ms
+1153 timing idealTree:node_modules/@angular/cli/node_modules/toidentifier Completed in 0ms
+1154 timing idealTree:node_modules/@angular/cli/node_modules/tslib Completed in 0ms
+1155 silly placeDep node_modules/@angular/cli @tufjs/models@3.0.1 OK for: tuf-js@3.1.0 want: 3.0.1
+1156 silly fetch manifest @tufjs/canonical-json@2.0.0
+1157 http fetch GET 200 https://registry.npmjs.org/@tufjs%2fcanonical-json 55ms (cache miss)
+1158 timing idealTree:node_modules/@angular/cli/node_modules/tuf-js Completed in 59ms
+1159 silly placeDep node_modules/@angular/cli @tufjs/canonical-json@2.0.0 OK for: @tufjs/models@3.0.1 want: 2.0.0
+1160 timing idealTree:node_modules/@angular/cli/node_modules/@tufjs/models Completed in 2ms
+1161 timing idealTree:node_modules/@angular/cli/node_modules/@tufjs/canonical-json Completed in 0ms
+1162 silly placeDep node_modules/@angular/cli media-typer@1.1.0 OK for: type-is@2.0.1 want: ^1.1.0
+1163 timing idealTree:node_modules/@angular/cli/node_modules/type-is Completed in 2ms
+1164 timing idealTree:node_modules/@angular/cli/node_modules/media-typer Completed in 0ms
+1165 silly placeDep node_modules/@angular/cli unique-slug@5.0.0 OK for: unique-filename@4.0.0 want: ^5.0.0
+1166 silly fetch manifest imurmurhash@^0.1.4
+1167 http fetch GET 200 https://registry.npmjs.org/imurmurhash 31ms (cache miss)
+1168 timing idealTree:node_modules/@angular/cli/node_modules/unique-filename Completed in 35ms
+1169 silly placeDep node_modules/@angular/cli imurmurhash@0.1.4 OK for: unique-slug@5.0.0 want: ^0.1.4
+1170 timing idealTree:node_modules/@angular/cli/node_modules/unique-slug Completed in 1ms
+1171 timing idealTree:node_modules/@angular/cli/node_modules/imurmurhash Completed in 0ms
+1172 timing idealTree:node_modules/@angular/cli/node_modules/unpipe Completed in 0ms
+1173 silly placeDep node_modules/@angular/cli spdx-correct@3.2.0 OK for: validate-npm-package-license@3.0.4 want: ^3.0.0
+1174 silly placeDep node_modules/@angular/cli spdx-expression-parse@3.0.1 OK for: validate-npm-package-license@3.0.4 want: ^3.0.0
+1175 silly fetch manifest spdx-license-ids@^3.0.0
+1176 silly fetch manifest spdx-exceptions@^2.1.0
+1177 http fetch GET 200 https://registry.npmjs.org/spdx-exceptions 27ms (cache miss)
+1178 http fetch GET 200 https://registry.npmjs.org/spdx-license-ids 31ms (cache miss)
+1179 timing idealTree:node_modules/@angular/cli/node_modules/validate-npm-package-license Completed in 35ms
+1180 silly placeDep node_modules/@angular/cli spdx-license-ids@3.0.22 OK for: spdx-correct@3.2.0 want: ^3.0.0
+1181 timing idealTree:node_modules/@angular/cli/node_modules/spdx-correct Completed in 2ms
+1182 silly placeDep node_modules/@angular/cli spdx-exceptions@2.5.0 OK for: spdx-expression-parse@3.0.1 want: ^2.1.0
+1183 timing idealTree:node_modules/@angular/cli/node_modules/spdx-expression-parse Completed in 1ms
+1184 timing idealTree:node_modules/@angular/cli/node_modules/spdx-exceptions Completed in 0ms
+1185 timing idealTree:node_modules/@angular/cli/node_modules/spdx-license-ids Completed in 0ms
+1186 timing idealTree:node_modules/@angular/cli/node_modules/validate-npm-package-name Completed in 0ms
+1187 timing idealTree:node_modules/@angular/cli/node_modules/vary Completed in 0ms
+1188 silly placeDep node_modules/@angular/cli isexe@2.0.0 OK for: which@2.0.2 want: ^2.0.0
+1189 timing idealTree:node_modules/@angular/cli/node_modules/which Completed in 1ms
+1190 timing idealTree:node_modules/@angular/cli/node_modules/isexe Completed in 0ms
+1191 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi ansi-styles@4.3.0 OK for: wrap-ansi@6.2.0 want: ^4.0.0
+1192 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi string-width@4.2.3 OK for: wrap-ansi@6.2.0 want: ^4.1.0
+1193 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi strip-ansi@6.0.1 OK for: wrap-ansi@6.2.0 want: ^6.0.0
+1194 silly fetch manifest color-convert@^2.0.1
+1195 http fetch GET 200 https://registry.npmjs.org/color-convert 29ms (cache miss)
+1196 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi Completed in 36ms
+1197 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi-cjs ansi-styles@4.3.0 OK for: wrap-ansi@7.0.0 want: ^4.0.0
+1198 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi-cjs string-width@4.2.3 OK for: wrap-ansi@7.0.0 want: ^4.1.0
+1199 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi-cjs strip-ansi@6.0.1 OK for: wrap-ansi@7.0.0 want: ^6.0.0
+1200 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi-cjs Completed in 8ms
+1201 timing idealTree:node_modules/@angular/cli/node_modules/wrappy Completed in 0ms
+1202 timing idealTree:node_modules/@angular/cli/node_modules/yallist Completed in 0ms
+1203 silly placeDep node_modules/@angular/cli cliui@9.0.1 OK for: yargs@18.0.0 want: ^9.0.1
+1204 silly placeDep node_modules/@angular/cli escalade@3.2.0 OK for: yargs@18.0.0 want: ^3.1.1
+1205 silly placeDep node_modules/@angular/cli get-caller-file@2.0.5 OK for: yargs@18.0.0 want: ^2.0.5
+1206 silly placeDep node_modules/@angular/cli y18n@5.0.8 OK for: yargs@18.0.0 want: ^5.0.5
+1207 silly placeDep node_modules/@angular/cli yargs-parser@22.0.0 OK for: yargs@18.0.0 want: ^22.0.0
+1208 timing idealTree:node_modules/@angular/cli/node_modules/yargs Completed in 6ms
+1209 silly placeDep node_modules/@angular/cli/node_modules/cliui wrap-ansi@9.0.2 OK for: cliui@9.0.1 want: ^9.0.0
+1210 timing idealTree:node_modules/@angular/cli/node_modules/cliui Completed in 1ms
+1211 timing idealTree:node_modules/@angular/cli/node_modules/escalade Completed in 0ms
+1212 timing idealTree:node_modules/@angular/cli/node_modules/get-caller-file Completed in 0ms
+1213 timing idealTree:node_modules/@angular/cli/node_modules/y18n Completed in 0ms
+1214 timing idealTree:node_modules/@angular/cli/node_modules/yargs-parser Completed in 0ms
+1215 timing idealTree:node_modules/@angular/cli/node_modules/yoctocolors-cjs Completed in 0ms
+1216 timing idealTree:node_modules/@angular/cli/node_modules/zod Completed in 0ms
+1217 timing idealTree:node_modules/@angular/cli/node_modules/zod-to-json-schema Completed in 0ms
+1218 silly placeDep node_modules/@angular/cli eastasianwidth@0.2.0 OK for: string-width@5.1.2 want: ^0.2.0
+1219 silly placeDep node_modules/@angular/cli/node_modules/@isaacs/cliui emoji-regex@9.2.2 OK for: string-width@5.1.2 want: ^9.2.2
+1220 timing idealTree:node_modules/@angular/cli/node_modules/@isaacs/cliui/node_modules/string-width Completed in 4ms
+1221 timing idealTree:node_modules/@angular/cli/node_modules/eastasianwidth Completed in 0ms
+1222 timing idealTree:node_modules/@angular/cli/node_modules/@isaacs/cliui/node_modules/emoji-regex Completed in 0ms
+1223 timing idealTree:node_modules/@angular/cli/node_modules/@isaacs/cliui/node_modules/wrap-ansi Completed in 0ms
+1224 silly placeDep node_modules/@angular/cli fast-json-stable-stringify@2.1.0 OK for: ajv@6.12.6 want: ^2.0.0
+1225 silly placeDep node_modules/@angular/cli/node_modules/@modelcontextprotocol/sdk json-schema-traverse@0.4.1 OK for: ajv@6.12.6 want: ^0.4.1
+1226 silly placeDep node_modules/@angular/cli uri-js@4.4.1 OK for: ajv@6.12.6 want: ^4.2.2
+1227 silly fetch manifest punycode@^2.1.0
+1228 http fetch GET 200 https://registry.npmjs.org/punycode 31ms (cache miss)
+1229 timing idealTree:node_modules/@angular/cli/node_modules/@modelcontextprotocol/sdk/node_modules/ajv Completed in 41ms
+1230 timing idealTree:node_modules/@angular/cli/node_modules/fast-json-stable-stringify Completed in 0ms
+1231 silly placeDep node_modules/@angular/cli punycode@2.3.1 OK for: uri-js@4.4.1 want: ^2.1.0
+1232 timing idealTree:node_modules/@angular/cli/node_modules/uri-js Completed in 2ms
+1233 timing idealTree:node_modules/@angular/cli/node_modules/punycode Completed in 0ms
+1234 timing idealTree:node_modules/@angular/cli/node_modules/@modelcontextprotocol/sdk/node_modules/json-schema-traverse Completed in 0ms
+1235 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/agent/node_modules/lru-cache Completed in 0ms
+1236 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/git/node_modules/lru-cache Completed in 0ms
+1237 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/git isexe@3.1.1 OK for: which@5.0.0 want: ^3.1.1
+1238 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/git/node_modules/which Completed in 2ms
+1239 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/git/node_modules/isexe Completed in 0ms
+1240 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/package-json lru-cache@10.4.3 OK for: hosted-git-info@8.1.0 want: ^10.0.1
+1241 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/package-json/node_modules/hosted-git-info Completed in 2ms
+1242 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/package-json/node_modules/lru-cache Completed in 0ms
+1243 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/promise-spawn isexe@3.1.1 OK for: which@5.0.0 want: ^3.1.1
+1244 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/promise-spawn/node_modules/which Completed in 2ms
+1245 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/promise-spawn/node_modules/isexe Completed in 0ms
+1246 silly placeDep node_modules/@angular/cli/node_modules/@npmcli/run-script isexe@3.1.1 OK for: which@5.0.0 want: ^3.1.1
+1247 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/run-script/node_modules/which Completed in 1ms
+1248 timing idealTree:node_modules/@angular/cli/node_modules/@npmcli/run-script/node_modules/isexe Completed in 0ms
+1249 timing idealTree:node_modules/@angular/cli/node_modules/body-parser/node_modules/iconv-lite Completed in 0ms
+1250 timing idealTree:node_modules/@angular/cli/node_modules/cacache/node_modules/lru-cache Completed in 0ms
+1251 silly placeDep node_modules/@angular/cli @isaacs/fs-minipass@4.0.1 OK for: tar@7.5.2 want: ^4.0.0
+1252 silly placeDep node_modules/@angular/cli/node_modules/cacache chownr@3.0.0 OK for: tar@7.5.2 want: ^3.0.0
+1253 silly placeDep node_modules/@angular/cli/node_modules/cacache yallist@5.0.0 OK for: tar@7.5.2 want: ^5.0.0
+1254 timing idealTree:node_modules/@angular/cli/node_modules/cacache/node_modules/tar Completed in 5ms
+1255 timing idealTree:node_modules/@angular/cli/node_modules/@isaacs/fs-minipass Completed in 0ms
+1256 timing idealTree:node_modules/@angular/cli/node_modules/cacache/node_modules/chownr Completed in 0ms
+1257 timing idealTree:node_modules/@angular/cli/node_modules/cacache/node_modules/yallist Completed in 0ms
+1258 timing idealTree:node_modules/@angular/cli/node_modules/cliui/node_modules/wrap-ansi Completed in 0ms
+1259 timing idealTree:node_modules/@angular/cli/node_modules/encoding/node_modules/iconv-lite Completed in 0ms
+1260 timing idealTree:node_modules/@angular/cli/node_modules/http-errors/node_modules/statuses Completed in 0ms
+1261 silly placeDep node_modules/@angular/cli @isaacs/brace-expansion@5.0.0 OK for: minimatch@10.1.1 want: ^5.0.0
+1262 silly fetch manifest @isaacs/balanced-match@^4.0.1
+1263 http fetch GET 200 https://registry.npmjs.org/@isaacs%2fbalanced-match 46ms (cache miss)
+1264 timing idealTree:node_modules/@angular/cli/node_modules/ignore-walk/node_modules/minimatch Completed in 49ms
+1265 silly placeDep node_modules/@angular/cli @isaacs/balanced-match@4.0.1 OK for: @isaacs/brace-expansion@5.0.0 want: ^4.0.1
+1266 timing idealTree:node_modules/@angular/cli/node_modules/@isaacs/brace-expansion Completed in 2ms
+1267 timing idealTree:node_modules/@angular/cli/node_modules/@isaacs/balanced-match Completed in 0ms
+1268 timing idealTree:node_modules/@angular/cli/node_modules/listr2/node_modules/wrap-ansi Completed in 0ms
+1269 timing idealTree:node_modules/@angular/cli/node_modules/log-symbols/node_modules/is-unicode-supported Completed in 0ms
+1270 silly placeDep node_modules/@angular/cli/node_modules/log-update is-fullwidth-code-point@5.1.0 OK for: slice-ansi@7.1.2 want: ^5.0.0
+1271 timing idealTree:node_modules/@angular/cli/node_modules/log-update/node_modules/slice-ansi Completed in 5ms
+1272 timing idealTree:node_modules/@angular/cli/node_modules/log-update/node_modules/is-fullwidth-code-point Completed in 0ms
+1273 timing idealTree:node_modules/@angular/cli/node_modules/log-update/node_modules/wrap-ansi Completed in 0ms
+1274 timing idealTree:node_modules/@angular/cli/node_modules/minipass-flush/node_modules/minipass Completed in 0ms
+1275 timing idealTree:node_modules/@angular/cli/node_modules/minipass-pipeline/node_modules/minipass Completed in 0ms
+1276 timing idealTree:node_modules/@angular/cli/node_modules/minipass-sized/node_modules/minipass Completed in 0ms
+1277 silly placeDep node_modules/@angular/cli/node_modules/node-gyp chownr@3.0.0 OK for: tar@7.5.2 want: ^3.0.0
+1278 silly placeDep node_modules/@angular/cli/node_modules/node-gyp yallist@5.0.0 OK for: tar@7.5.2 want: ^5.0.0
+1279 timing idealTree:node_modules/@angular/cli/node_modules/node-gyp/node_modules/tar Completed in 3ms
+1280 timing idealTree:node_modules/@angular/cli/node_modules/node-gyp/node_modules/chownr Completed in 0ms
+1281 silly placeDep node_modules/@angular/cli/node_modules/node-gyp isexe@3.1.1 OK for: which@5.0.0 want: ^3.1.1
+1282 timing idealTree:node_modules/@angular/cli/node_modules/node-gyp/node_modules/which Completed in 1ms
+1283 timing idealTree:node_modules/@angular/cli/node_modules/node-gyp/node_modules/isexe Completed in 0ms
+1284 timing idealTree:node_modules/@angular/cli/node_modules/node-gyp/node_modules/yallist Completed in 0ms
+1285 timing idealTree:node_modules/@angular/cli/node_modules/npm-packlist/node_modules/proc-log Completed in 0ms
+1286 silly placeDep node_modules/@angular/cli/node_modules/npm-pick-manifest hosted-git-info@8.1.0 OK for: npm-package-arg@12.0.2 want: ^8.0.0
+1287 timing idealTree:node_modules/@angular/cli/node_modules/npm-pick-manifest/node_modules/npm-package-arg Completed in 2ms
+1288 silly placeDep node_modules/@angular/cli/node_modules/npm-pick-manifest lru-cache@10.4.3 OK for: hosted-git-info@8.1.0 want: ^10.0.1
+1289 timing idealTree:node_modules/@angular/cli/node_modules/npm-pick-manifest/node_modules/hosted-git-info Completed in 1ms
+1290 timing idealTree:node_modules/@angular/cli/node_modules/npm-pick-manifest/node_modules/lru-cache Completed in 0ms
+1291 silly placeDep node_modules/@angular/cli/node_modules/npm-registry-fetch hosted-git-info@8.1.0 OK for: npm-package-arg@12.0.2 want: ^8.0.0
+1292 timing idealTree:node_modules/@angular/cli/node_modules/npm-registry-fetch/node_modules/npm-package-arg Completed in 1ms
+1293 silly placeDep node_modules/@angular/cli/node_modules/npm-registry-fetch lru-cache@10.4.3 OK for: hosted-git-info@8.1.0 want: ^10.0.1
+1294 timing idealTree:node_modules/@angular/cli/node_modules/npm-registry-fetch/node_modules/hosted-git-info Completed in 1ms
+1295 timing idealTree:node_modules/@angular/cli/node_modules/npm-registry-fetch/node_modules/lru-cache Completed in 0ms
+1296 silly placeDep node_modules/@angular/cli/node_modules/pacote hosted-git-info@8.1.0 OK for: npm-package-arg@12.0.2 want: ^8.0.0
+1297 timing idealTree:node_modules/@angular/cli/node_modules/pacote/node_modules/npm-package-arg Completed in 1ms
+1298 silly placeDep node_modules/@angular/cli/node_modules/pacote lru-cache@10.4.3 OK for: hosted-git-info@8.1.0 want: ^10.0.1
+1299 timing idealTree:node_modules/@angular/cli/node_modules/pacote/node_modules/hosted-git-info Completed in 1ms
+1300 timing idealTree:node_modules/@angular/cli/node_modules/pacote/node_modules/lru-cache Completed in 0ms
+1301 timing idealTree:node_modules/@angular/cli/node_modules/path-scurry/node_modules/lru-cache Completed in 0ms
+1302 timing idealTree:node_modules/@angular/cli/node_modules/string-width-cjs/node_modules/emoji-regex Completed in 0ms
+1303 timing idealTree:node_modules/@angular/cli/node_modules/string-width-cjs/node_modules/is-fullwidth-code-point Completed in 0ms
+1304 silly placeDep node_modules/@angular/cli/node_modules/string-width-cjs ansi-regex@5.0.1 OK for: strip-ansi@6.0.1 want: ^5.0.1
+1305 timing idealTree:node_modules/@angular/cli/node_modules/string-width-cjs/node_modules/strip-ansi Completed in 1ms
+1306 timing idealTree:node_modules/@angular/cli/node_modules/string-width-cjs/node_modules/ansi-regex Completed in 0ms
+1307 timing idealTree:node_modules/@angular/cli/node_modules/strip-ansi-cjs/node_modules/ansi-regex Completed in 0ms
+1308 silly placeDep node_modules/@angular/cli/node_modules/tar/node_modules/fs-minipass minipass@3.3.6 OK for: fs-minipass@2.1.0 want: ^3.0.0
+1309 timing idealTree:node_modules/@angular/cli/node_modules/tar/node_modules/fs-minipass Completed in 1ms
+1310 timing idealTree:node_modules/@angular/cli/node_modules/tar/node_modules/minipass Completed in 0ms
+1311 silly placeDep node_modules/@angular/cli/node_modules/tar/node_modules/minizlib minipass@3.3.6 OK for: minizlib@2.1.2 want: ^3.0.0
+1312 timing idealTree:node_modules/@angular/cli/node_modules/tar/node_modules/minizlib Completed in 1ms
+1313 silly placeDep node_modules/@angular/cli color-convert@2.0.1 OK for: ansi-styles@4.3.0 want: ^2.0.1
+1314 silly fetch manifest color-name@~1.1.4
+1315 http fetch GET 200 https://registry.npmjs.org/color-name 31ms (cache miss)
+1316 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi-cjs/node_modules/ansi-styles Completed in 34ms
+1317 silly placeDep node_modules/@angular/cli color-name@1.1.4 OK for: color-convert@2.0.1 want: ~1.1.4
+1318 timing idealTree:node_modules/@angular/cli/node_modules/color-convert Completed in 3ms
+1319 timing idealTree:node_modules/@angular/cli/node_modules/color-name Completed in 0ms
+1320 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi-cjs emoji-regex@8.0.0 OK for: string-width@4.2.3 want: ^8.0.0
+1321 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi-cjs is-fullwidth-code-point@3.0.0 OK for: string-width@4.2.3 want: ^3.0.0
+1322 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi-cjs/node_modules/string-width Completed in 3ms
+1323 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi-cjs/node_modules/emoji-regex Completed in 0ms
+1324 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi-cjs/node_modules/is-fullwidth-code-point Completed in 1ms
+1325 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi-cjs ansi-regex@5.0.1 OK for: strip-ansi@6.0.1 want: ^5.0.1
+1326 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi-cjs/node_modules/strip-ansi Completed in 1ms
+1327 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi-cjs/node_modules/ansi-regex Completed in 0ms
+1328 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi/node_modules/ansi-styles Completed in 0ms
+1329 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi emoji-regex@8.0.0 OK for: string-width@4.2.3 want: ^8.0.0
+1330 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi is-fullwidth-code-point@3.0.0 OK for: string-width@4.2.3 want: ^3.0.0
+1331 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi/node_modules/string-width Completed in 4ms
+1332 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi/node_modules/emoji-regex Completed in 0ms
+1333 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi/node_modules/is-fullwidth-code-point Completed in 0ms
+1334 silly placeDep node_modules/@angular/cli/node_modules/wrap-ansi ansi-regex@5.0.1 OK for: strip-ansi@6.0.1 want: ^5.0.1
+1335 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi/node_modules/strip-ansi Completed in 2ms
+1336 timing idealTree:node_modules/@angular/cli/node_modules/wrap-ansi/node_modules/ansi-regex Completed in 0ms
+1337 timing idealTree:node_modules/@angular/cli/node_modules/tar/node_modules/fs-minipass/node_modules/minipass Completed in 0ms
+1338 timing idealTree:node_modules/@angular/cli/node_modules/tar/node_modules/minizlib/node_modules/minipass Completed in 0ms
+1339 timing idealTree:buildDeps Completed in 6979ms
+1340 timing idealTree:fixDepFlags Completed in 5ms
+1341 warn EBADENGINE Unsupported engine {
+1341 warn EBADENGINE   package: '@angular/cli@20.3.9',
+1341 warn EBADENGINE   required: {
+1341 warn EBADENGINE     npm: '^6.11.0 || ^7.5.6 || >=8.0.0',
+1341 warn EBADENGINE     node: '^20.19.0 || ^22.12.0 || >=24.0.0',
+1341 warn EBADENGINE     yarn: '>= 1.13.0'
+1341 warn EBADENGINE   },
+1341 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1341 warn EBADENGINE }
+1342 warn EBADENGINE Unsupported engine {
+1342 warn EBADENGINE   package: '@angular-devkit/architect@0.2003.9',
+1342 warn EBADENGINE   required: {
+1342 warn EBADENGINE     npm: '^6.11.0 || ^7.5.6 || >=8.0.0',
+1342 warn EBADENGINE     node: '^20.19.0 || ^22.12.0 || >=24.0.0',
+1342 warn EBADENGINE     yarn: '>= 1.13.0'
+1342 warn EBADENGINE   },
+1342 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1342 warn EBADENGINE }
+1343 warn EBADENGINE Unsupported engine {
+1343 warn EBADENGINE   package: '@angular-devkit/core@20.3.9',
+1343 warn EBADENGINE   required: {
+1343 warn EBADENGINE     npm: '^6.11.0 || ^7.5.6 || >=8.0.0',
+1343 warn EBADENGINE     node: '^20.19.0 || ^22.12.0 || >=24.0.0',
+1343 warn EBADENGINE     yarn: '>= 1.13.0'
+1343 warn EBADENGINE   },
+1343 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1343 warn EBADENGINE }
+1344 warn EBADENGINE Unsupported engine {
+1344 warn EBADENGINE   package: '@angular-devkit/schematics@20.3.9',
+1344 warn EBADENGINE   required: {
+1344 warn EBADENGINE     npm: '^6.11.0 || ^7.5.6 || >=8.0.0',
+1344 warn EBADENGINE     node: '^20.19.0 || ^22.12.0 || >=24.0.0',
+1344 warn EBADENGINE     yarn: '>= 1.13.0'
+1344 warn EBADENGINE   },
+1344 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1344 warn EBADENGINE }
+1345 warn EBADENGINE Unsupported engine {
+1345 warn EBADENGINE   package: '@listr2/prompt-adapter-inquirer@3.0.1',
+1345 warn EBADENGINE   required: { node: '>=20.0.0' },
+1345 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1345 warn EBADENGINE }
+1346 warn EBADENGINE Unsupported engine {
+1346 warn EBADENGINE   package: 'listr2@9.0.1',
+1346 warn EBADENGINE   required: { node: '>=20.0.0' },
+1346 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1346 warn EBADENGINE }
+1347 warn EBADENGINE Unsupported engine {
+1347 warn EBADENGINE   package: '@schematics/angular@20.3.9',
+1347 warn EBADENGINE   required: {
+1347 warn EBADENGINE     npm: '^6.11.0 || ^7.5.6 || >=8.0.0',
+1347 warn EBADENGINE     node: '^20.19.0 || ^22.12.0 || >=24.0.0',
+1347 warn EBADENGINE     yarn: '>= 1.13.0'
+1347 warn EBADENGINE   },
+1347 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1347 warn EBADENGINE }
+1348 warn EBADENGINE Unsupported engine {
+1348 warn EBADENGINE   package: 'npm-package-arg@13.0.0',
+1348 warn EBADENGINE   required: { node: '^20.17.0 || >=22.9.0' },
+1348 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1348 warn EBADENGINE }
+1349 warn EBADENGINE Unsupported engine {
+1349 warn EBADENGINE   package: 'pacote@21.0.0',
+1349 warn EBADENGINE   required: { node: '^20.17.0 || >=22.9.0' },
+1349 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1349 warn EBADENGINE }
+1350 warn EBADENGINE Unsupported engine {
+1350 warn EBADENGINE   package: 'yargs@18.0.0',
+1350 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=23' },
+1350 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1350 warn EBADENGINE }
+1351 warn EBADENGINE Unsupported engine {
+1351 warn EBADENGINE   package: 'mute-stream@3.0.0',
+1351 warn EBADENGINE   required: { node: '^20.17.0 || >=22.9.0' },
+1351 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1351 warn EBADENGINE }
+1352 warn EBADENGINE Unsupported engine {
+1352 warn EBADENGINE   package: 'hosted-git-info@9.0.2',
+1352 warn EBADENGINE   required: { node: '^20.17.0 || >=22.9.0' },
+1352 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1352 warn EBADENGINE }
+1353 warn EBADENGINE Unsupported engine {
+1353 warn EBADENGINE   package: 'lru-cache@11.2.2',
+1353 warn EBADENGINE   required: { node: '20 || >=22' },
+1353 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1353 warn EBADENGINE }
+1354 warn EBADENGINE Unsupported engine {
+1354 warn EBADENGINE   package: 'npm-packlist@10.0.3',
+1354 warn EBADENGINE   required: { node: '^20.17.0 || >=22.9.0' },
+1354 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1354 warn EBADENGINE }
+1355 warn EBADENGINE Unsupported engine {
+1355 warn EBADENGINE   package: 'ignore-walk@8.0.0',
+1355 warn EBADENGINE   required: { node: '^20.17.0 || >=22.9.0' },
+1355 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1355 warn EBADENGINE }
+1356 warn EBADENGINE Unsupported engine {
+1356 warn EBADENGINE   package: 'proc-log@6.0.0',
+1356 warn EBADENGINE   required: { node: '^20.17.0 || >=22.9.0' },
+1356 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1356 warn EBADENGINE }
+1357 warn EBADENGINE Unsupported engine {
+1357 warn EBADENGINE   package: 'minimatch@10.1.1',
+1357 warn EBADENGINE   required: { node: '20 || >=22' },
+1357 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1357 warn EBADENGINE }
+1358 warn EBADENGINE Unsupported engine {
+1358 warn EBADENGINE   package: 'cliui@9.0.1',
+1358 warn EBADENGINE   required: { node: '>=20' },
+1358 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1358 warn EBADENGINE }
+1359 warn EBADENGINE Unsupported engine {
+1359 warn EBADENGINE   package: 'yargs-parser@22.0.0',
+1359 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=23' },
+1359 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1359 warn EBADENGINE }
+1360 warn EBADENGINE Unsupported engine {
+1360 warn EBADENGINE   package: '@isaacs/brace-expansion@5.0.0',
+1360 warn EBADENGINE   required: { node: '20 || >=22' },
+1360 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1360 warn EBADENGINE }
+1361 warn EBADENGINE Unsupported engine {
+1361 warn EBADENGINE   package: '@isaacs/balanced-match@4.0.1',
+1361 warn EBADENGINE   required: { node: '20 || >=22' },
+1361 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+1361 warn EBADENGINE }
+1362 timing idealTree Completed in 7028ms
+1363 timing reify:loadTrees Completed in 7032ms
+1364 timing reify:diffTrees Completed in 6ms
+1365 silly reify moves {}
+1366 timing reify:retireShallow Completed in 0ms
+1367 timing reify:rollback:createSparse Completed in 0ms
+1368 timing reify:rollback:retireShallow Completed in 0ms
+1369 timing command:install Completed in 7163ms
+1370 verbose stack Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules'
+1371 verbose cwd /home/ubuntu/frontend
+1372 verbose Linux 6.14.0-1015-aws
+1373 verbose node v18.19.1
+1374 verbose npm  v9.2.0
+1375 error code EACCES
+1376 error syscall mkdir
+1377 error path /usr/local/lib/node_modules
+1378 error errno -13
+1379 error [Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules'] {
+1379 error   errno: -13,
+1379 error   code: 'EACCES',
+1379 error   syscall: 'mkdir',
+1379 error   path: '/usr/local/lib/node_modules'
+1379 error }
+1380 error
+1380 error The operation was rejected by your operating system.
+1380 error It is likely you do not have the permissions to access this file as the current user
+1380 error
+1380 error If you believe this might be a permissions issue, please double-check the
+1380 error permissions of the file and its containing directories, or try running
+1380 error the command again as root/Administrator.
+1381 verbose exit -13
+1382 timing npm Completed in 7221ms
+1383 verbose unfinished npm timer reify 1762948156992
+1384 verbose unfinished npm timer reify:createSparse 1762948164036
+1385 verbose code -13
+1386 error A complete log of this run can be found in:
+1386 error     /home/ubuntu/.npm/_logs/2025-11-12T11_49_16_939Z-debug-0.log

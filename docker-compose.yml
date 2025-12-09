@@ -1,0 +1,53 @@
+version: "3.9"
+
+services:
+  db:
+    image: mysql:8
+    container_name: hrms_db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: hrms
+      MYSQL_USER: hrmsuser
+      MYSQL_PASSWORD: hrmspass
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - hrms_network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: hrms_backend
+    depends_on:
+      - db
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/hrms
+      SPRING_DATASOURCE_USERNAME: hrmsuser
+      SPRING_DATASOURCE_PASSWORD: hrmspass
+    ports:
+      - "8080:8080"
+    networks:
+      - hrms_network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: hrms_frontend
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+    networks:
+      - hrms_network
+
+volumes:
+  db_data:
+
+networks:
+  hrms_network:
+    driver: bridge
